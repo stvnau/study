@@ -1,0 +1,80 @@
+{
+  "area": "sales",
+  "intro": "Mastery in sales is not about pressure or charm — it is about creating the conditions in which someone freely chooses to act. The elite salesperson understands that every deal is fundamentally a negotiation of perceived value, and that value lives in the mind of the buyer, not on your feature sheet. To sell well is to listen with surgical precision, frame reality with clarity, and move people from inertia to decision with honesty and intelligence. It requires strategy, patience, self-awareness, and the discipline to know when to push and when to go silent.",
+  "principles": [
+    {
+      "title": "Win Before the Room",
+      "summary": "The outcome of most sales conversations is determined before they begin.",
+      "detail": "Pre-call research, a clear hypothesis about the buyer's pain, and a prepared opening question give you an asymmetric advantage. Salespeople who walk in unprepared are improvising against a buyer who knows their own world cold. Preparation is not just professionalism — it is a competitive weapon.",
+      "practice": "Before your next sales call, write down three things the prospect almost certainly cares about, one thing they probably fear, and the single most important question you want answered."
+    },
+    {
+      "title": "Sell the Outcome, Not the Object",
+      "summary": "People do not buy products; they buy the future state the product enables.",
+      "detail": "When you pitch features, you invite comparison. When you articulate the life or business the buyer gets on the other side of the decision, you move the conversation to a different register. The best salespeople are fluent translators — they hear what someone wants and reflect it back in the language of results, relief, and identity.",
+      "practice": "Take your standard product description and rewrite it entirely from the buyer's perspective: what does their day, quarter, or reputation look like after they buy?"
+    },
+    {
+      "title": "Questions Are Leverage",
+      "summary": "The salesperson who asks the better questions controls the conversation.",
+      "detail": "Strategic questions do three things at once: they surface information you need, they make the buyer articulate their own pain (which is far more convincing than you describing it), and they signal that you are thinking rather than pitching. The moment you stop asking and start telling, you lose influence. Silence after a question is not awkward — it is productive.",
+      "practice": "Identify the one question you avoid asking because the answer might complicate the deal. Ask it on your next call."
+    },
+    {
+      "title": "Trust Is the Only Durable Advantage",
+      "summary": "Every tactical sales trick has a half-life; trust compounds indefinitely.",
+      "detail": "Buyers who trust you will tell you when something is not working, refer others without being asked, and give you the benefit of the doubt when things go wrong. Trust is built not through rapport-building small talk but through keeping micro-commitments, telling people things they did not want to hear, and being right about your predictions. It is slow to build and nearly impossible to rebuild once broken.",
+      "practice": "Find one thing you have been softening or omitting in your deals to make them easier to close. Say it plainly this week and watch what happens."
+    },
+    {
+      "title": "Read the Real Objection",
+      "summary": "The stated objection is rarely the blocking objection.",
+      "detail": "'It's too expensive' usually means 'I don't see enough value yet' or 'I don't have budget authority.' 'I need to think about it' often means 'I don't trust something about this yet.' Skilled salespeople treat the stated objection as a starting point for diagnosis, not a problem to overcome with a counter-argument. Pushing back on the surface objection without understanding the root one almost always makes things worse.",
+      "practice": "When you hear a common objection this week, resist answering it immediately. Instead, ask one follow-up question: 'Help me understand what's behind that for you.'"
+    },
+    {
+      "title": "Timing Is a Skill",
+      "summary": "Asking for the close at the wrong moment destroys what asking at the right moment builds.",
+      "detail": "Premature closes create resistance; late ones lose momentum. The signal to ask is not the passage of time or the number of questions answered — it is a clear alignment between the buyer's stated problem, your offered solution, and their visible energy toward a decision. Developing timing is developing sensitivity to emotional and logical readiness simultaneously.",
+      "practice": "After your next three conversations, score each one on a 1-5 scale for 'buyer readiness' at the moment you asked for the next step. Notice any patterns."
+    },
+    {
+      "title": "Lose Well",
+      "summary": "How you handle a lost deal often determines whether it stays lost.",
+      "detail": "Most salespeople disappear after a no, which leaves relationship capital on the table. A concise, gracious acknowledgment of the decision — with a genuine expression of interest in their outcome — keeps the door open. Circumstances change, budgets return, new problems emerge. The salesperson who lost well is the one who gets called when that happens.",
+      "practice": "Send a brief, non-pitchy note to the last three deals you lost. No ask, no re-sell — just a genuine 'hope it works out' with a useful insight if you have one."
+    }
+  ],
+  "teachings": [
+    {
+      "mentor": "sun_tzu",
+      "title": "Know Your Battlefield",
+      "lesson": "Sun Tzu held that victory begins with intelligence, not action. The general who wins has already accounted for terrain, weather, the enemy's strengths, and the morale of his own troops before the first move is made. In sales, this translates directly: you must understand the competitive landscape, the buyer's internal dynamics, and the forces working against your deal before you open your mouth. Improvised strategy against a prepared opponent is almost always a losing proposition.",
+      "application": "Map the full picture of a current deal — the decision-maker, the internal champion, the skeptic, the competitor — before your next meeting, and let that map shape your approach."
+    },
+    {
+      "mentor": "machiavelli",
+      "title": "See People As They Are, Not As They Present",
+      "lesson": "Machiavelli's enduring contribution was the insistence on realism over idealism — that effective action requires seeing human motivation clearly, including vanity, self-interest, and the gap between what people say and what they do. In sales, the buyer who says 'we make decisions by committee' may mean 'I need cover for a choice I've already made.' The buyer who says 'price isn't the issue' may mean the opposite. Naïve salespeople take stated motivations at face value; effective ones probe beneath them.",
+      "application": "Identify the real self-interest of your most important prospect this week — what do they personally win or protect by choosing you, and how clearly are you speaking to that?"
+    },
+    {
+      "mentor": "franklin",
+      "title": "The Power of Letting People Convince Themselves",
+      "lesson": "Franklin was a master of indirect persuasion. He understood that people are most committed to ideas they believe they arrived at themselves, and he designed conversations to guide others toward his conclusions while appearing merely to inquire. He would present his views tentatively, ask for the other person's thinking, and let the logic unfold through dialogue rather than declaration. This approach disarmed defensiveness and produced agreements that stuck.",
+      "application": "In your next negotiation, replace three statements you would normally make with questions that invite the buyer to arrive at the same conclusion on their own."
+    },
+    {
+      "mentor": "socrates",
+      "title": "The Examined Objection",
+      "lesson": "Socrates dismantled poor thinking not by arguing against it but by asking questions that made its contradictions visible. When someone said they knew something, he simply asked them to explain it — and the explanation often collapsed under its own weight. In sales, when a buyer raises an objection, the Socratic move is not to rebut it but to ask them to walk you through the thinking behind it. Often, the objection begins to dissolve as they articulate it.",
+      "application": "When you hear 'we're happy with our current vendor,' try asking: 'What would have to be true for you to consider making a change?' — and listen without interrupting."
+    },
+    {
+      "mentor": "cicero",
+      "title": "Structure Is Persuasion",
+      "lesson": "Cicero taught that rhetoric is not decoration on top of argument — structure IS argument. A well-ordered presentation moves a listener from attention, through understanding, to conviction and action in a predictable sequence. The salesperson who presents information without structure asks the buyer to do the organizational work themselves, and most buyers won't. Clarity of structure communicates confidence and respects the listener's time.",
+      "application": "Restructure your next pitch deck or proposal so that each section answers exactly one question the buyer is implicitly asking, in the order they would naturally ask it."
+    }
+  ]
+}

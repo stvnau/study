@@ -1,0 +1,60 @@
+{
+  "mentor": "seneca",
+  "lifespan": "c. 4 BC–65 AD",
+  "title": "Roman statesman, Stoic philosopher & playwright",
+  "summary": "Lucius Annaeus Seneca was the most prominent Roman intellectual of the first century AD — a prolific writer, successful lawyer, imperial adviser, and the wealthiest private citizen in Rome. The tension between his philosophical teachings on simplicity and virtue and his own turbulent life inside Nero's court makes him one of antiquity's most fascinating and contested figures. His essays and letters on time, death, friendship, and the examined life remain among the most readable works of ancient philosophy.",
+  "life": [
+    "Seneca was born around 4 BC in Corduba (modern Córdoba, Spain) into a wealthy equestrian family. His father, Seneca the Elder, was a celebrated rhetorician. The young Seneca was brought to Rome as a child and received an excellent education, studying Stoic philosophy under Attalus and Sotion. He suffered severe respiratory illness throughout his life — likely tuberculosis — and later credited his study of philosophy with giving him a reason not to take his own life during the worst of it.",
+    "His career in public life was brilliant but precarious. He became a successful advocate and then a quaestor, accumulating considerable wealth and literary reputation. The emperor Caligula reportedly came close to having him executed out of jealousy at his oratorical gifts. Under Claudius, he was exiled to Corsica in 41 AD on a charge of adultery with the emperor's niece — a charge most historians regard as politically motivated. He spent eight years in exile, during which he wrote philosophical consolations and his early philosophical works.",
+    "Recalled in 49 AD by Claudius's new wife Agrippina the Younger, Seneca was appointed tutor to her twelve-year-old son, who would become the emperor Nero. When Nero acceded to the throne in 54 AD, Seneca and the Praetorian prefect Burrus effectively co-governed the empire during its first five years — a period later called the quinquennium Neronis and praised by later emperors as a model of good administration. Seneca wrote Nero's speeches, guided legal reform, and tried to moderate the emperor's worst impulses. He accumulated enormous wealth in the process, becoming the target of critics who noted the gap between his Stoic teachings and his riches.",
+    "As Nero's behaviour deteriorated after the death of Burrus in 62 AD, Seneca repeatedly tried to retire from public life. Nero refused. In 65 AD, following the discovery of the Pisonian conspiracy against Nero's life, Seneca was accused of involvement — the evidence was thin — and Nero ordered him to commit suicide. Seneca died in the manner of Socrates and Cato, whom he had written about with admiration: calmly, in conversation with his friends, cutting his own veins. His wife Paulina attempted to die with him; Nero had her wounds bound and she survived.",
+    "Seneca's philosophical output is astonishing in range and volume: moral essays, a collection of 124 letters to his friend Lucilius, nine tragedies, a study of natural phenomena, and a satirical piece on the death of Claudius. The 'Letters to Lucilius' in particular have never gone out of print — they address with unusual directness the ordinary fears of intelligent people: the waste of time, the terror of death, the corruption of ambition. His central theme was the ownership of one's time as the prerequisite for any meaningful life."
+  ],
+  "ideas": [
+    {
+      "name": "Time as Our Only True Possession",
+      "detail": "Seneca opens his essay 'On the Shortness of Life' with the observation that life is not short — we simply waste vast portions of it. He distinguished between the time we actually possess (the present) and the time we squander on business, social obligations, and worry about the future. His insistence that reclaiming time is the first act of philosophy has lost none of its urgency."
+    },
+    {
+      "name": "Rehearsal of Adversity (Premeditatio Malorum)",
+      "detail": "Seneca advocated regularly imagining worst-case scenarios — poverty, exile, illness, death — not to invite despair but to strip those possibilities of their power to terrify. By rehearsing hardship in imagination, we stop being ruled by the fear of it and discover that most of what we dread is survivable or even manageable."
+    },
+    {
+      "name": "The Quality of Friendship",
+      "detail": "Seneca argued that genuine friendship requires admitting a person fully into your confidence and treating them as an equal in virtue — not using them instrumentally. His letters to Lucilius model this ideal: they are frank about his own failures and uncertainties in a way that distinguished him from many ancient moralists who wrote as if they had already achieved what they recommended."
+    },
+    {
+      "name": "Voluntary Simplicity as Freedom",
+      "detail": "Despite his own great wealth, Seneca repeatedly argued that the philosopher should practice living simply — not as permanent asceticism but as periodic discipline to prove to oneself that comfort is not necessity. He wrote of setting aside days to eat frugally and sleep poorly, not from masochism but to discover that deprivation holds less power over a trained mind."
+    },
+    {
+      "name": "The Examined Death",
+      "detail": "Seneca returned to the subject of death in nearly every major work, arguing that our entire relationship to life changes once we have genuinely reckoned with our mortality. He saw dying as the final test of a philosophical life and spent considerable energy trying to approach his own death without drama or complaint — a test he reportedly met."
+    }
+  ],
+  "works": [
+    "Letters to Lucilius (Epistulae Morales ad Lucilium) — 124 philosophical letters",
+    "On the Shortness of Life (De Brevitate Vitae)",
+    "On the Tranquility of Mind (De Tranquillitate Animi)",
+    "On Anger (De Ira)",
+    "Natural Questions (Naturales Quaestiones)",
+    "Nine tragedies including Medea, Thyestes, and Phaedra",
+    "Apocolocyntosis — satire on the death of the emperor Claudius"
+  ],
+  "quotes": [
+    "Omnia, Lucili, aliena sunt, tempus tantum nostrum est. (Everything, Lucilius, belongs to others; time alone is ours.)",
+    "Non differtur vita transcurrit. (Life is not postponed — it passes.)"
+  ],
+  "apply": [
+    "Do a 'time audit' for one week — log how each hour is actually spent. Seneca's central claim is that we do not see how much time we squander; the audit makes the invisible visible.",
+    "Practice premeditatio malorum: spend five minutes imagining a realistic worst case for a current worry, then think through how you would actually cope. The fear almost always exceeds the reality.",
+    "Periodically simplify on purpose — skip a meal, spend a weekend without conveniences you usually rely on. The goal is not suffering but discovering that you are more capable of managing with less than your habits suggest.",
+    "Before agreeing to any significant commitment, ask whether you are trading time (your only real asset) for something you genuinely value, or simply drifting into busyness because it is easier than choosing.",
+    "Write letters — even unsent ones — to someone you respect about what you are actually thinking and learning. Seneca's letters gained their power from the discipline of articulating his ideas to another person."
+  ],
+  "learnMore": [
+    "Letters from a Stoic (Epistulae Morales) by Seneca (Robin Campbell translation, Penguin Classics)",
+    "On the Shortness of Life by Seneca (C.D.N. Costa translation, Penguin Great Ideas)",
+    "Dying Every Day: Seneca at the Court of Nero by James Romm (Knopf, 2014)"
+  ]
+}

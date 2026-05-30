@@ -1,0 +1,57 @@
+{
+  "mentor": "epictetus",
+  "lifespan": "c. 50–135 AD",
+  "title": "Greek Stoic philosopher & former slave",
+  "summary": "Epictetus was born a slave in the Roman Empire and became one of antiquity's most influential moral teachers, counting emperors among his admirers. He wrote nothing himself — his philosophy survives in lecture notes compiled by his student Arrian — yet his ideas about freedom, will, and the limits of what we can control have shaped Stoic thought from Marcus Aurelius to modern cognitive therapy. His authority came not from position or wealth but from the visible alignment of his life with his teaching.",
+  "life": [
+    "Epictetus was born around 50 AD in Hierapolis, a Greek-speaking city in what is now southwestern Turkey. His name is itself a Greek word meaning 'acquired' — reflecting his status as a slave, probably obtained in childhood. He was taken to Rome and became the property of Epaphroditus, a powerful freedman who served as secretary to the emperor Nero. According to later tradition, Epaphroditus broke Epictetus's leg as a casual demonstration of the master's power; Epictetus reportedly remarked, calmly, that the bone would break — and when it did, that he had said so.",
+    "While still enslaved, Epictetus was permitted to study Stoic philosophy under Musonius Rufus, one of the most rigorous and demanding Stoic teachers in Rome. This access to philosophical education — unusual for a slave — would define the rest of his life. He gained his freedom at some point, likely after the death of Nero, and began teaching philosophy in Rome. When the emperor Domitian expelled philosophers from Rome around 89–94 AD (he found independent moral thinkers threatening to his authority), Epictetus moved to Nicopolis in northwestern Greece.",
+    "At Nicopolis, Epictetus founded a school that attracted serious students from across the empire. He lived simply — reportedly owning little more than a mat, a lamp, and an iron pot — and his teaching had a blunt, personal urgency quite different from the more literary Stoicism of Seneca. His student Flavius Arrianus (known as Arrian), who later became a prominent historian and governor, took detailed notes on the lectures and eventually published them as the 'Discourses' (of which four books survive out of an original eight) and a condensed summary called the 'Enchiridion' (Handbook). Epictetus did not approve of this publication but it is through these texts that his thought survives.",
+    "Marcus Aurelius, who became emperor decades after Epictetus's death, cited the 'Discourses' as one of the most important things he had ever read — a gift from his tutor Rusticus. This cross-generational influence — from a Greek slave who owned almost nothing to the most powerful man in the world — is itself the most vivid illustration of Epictetus's central teaching: that the quality of your inner life is independent of your external circumstances.",
+    "Epictetus died around 135 AD, having lived to old age in relative obscurity. He never sought fame, wrote no books, held no office, and accumulated no wealth. What he left was a tradition: the idea that freedom is primarily an inner achievement, available in principle to every human being regardless of their social condition — an idea that would re-emerge in Stoic philosophy, in early Christianity, in Viktor Frankl's work, and in modern cognitive behavioural therapy."
+  ],
+  "ideas": [
+    {
+      "name": "The Dichotomy of Control",
+      "detail": "Epictetus opens the 'Enchiridion' with his most fundamental claim: some things are 'up to us' (eph' hemin) — our judgments, desires, impulses, and aversions — and some are not, including our body, reputation, property, and the actions of other people. Focusing effort and emotional investment only on what is genuinely within our control is both the beginning and the end of his philosophy."
+    },
+    {
+      "name": "The Role We Are Given",
+      "detail": "Epictetus used the metaphor of an actor in a play: the role may be of a king, a slave, or a cripple — we do not choose it. What we choose is how well we play it. He argued against the complaint that life has been unfair in its assignment of circumstances, insisting instead on excellence within whatever situation we inhabit."
+    },
+    {
+      "name": "Desire as the Root of Suffering",
+      "detail": "Epictetus taught that unhappiness is caused by desiring things outside our control — wealth, health, other people's approval — and by fearing their absence. The cure is not to suppress desire but to redirect it entirely toward what is genuinely within our power: our own character, judgment, and effort. This internal reorientation is the whole of practical philosophy."
+    },
+    {
+      "name": "Philosophy as Transformation, Not Decoration",
+      "detail": "Epictetus was scathing about students who treated philosophy as an intellectual accomplishment — memorising arguments and quoting Chrysippus at dinner parties. He insisted that the only sign of philosophical progress is a change in behaviour: less complaint, less fear, more equanimity under pressure. 'Show me that you are making progress' meant show me how you behave, not what you can recite."
+    },
+    {
+      "name": "Universal Human Dignity",
+      "detail": "From his own experience of slavery, Epictetus developed a consistent insistence that no human being is inferior by nature. He argued that God (or the rational principle governing the cosmos) had given all human beings the same essential faculty of reason and the same capacity for moral progress. Social ranks were external arrangements; the inner faculty that made freedom possible was universal."
+    }
+  ],
+  "works": [
+    "Discourses (Diatribai) — lecture notes compiled by Arrian, four books surviving",
+    "Enchiridion (Handbook) — condensed summary of key teachings, compiled by Arrian",
+    "Fragments — additional sayings preserved in later authors"
+  ],
+  "quotes": [
+    "Make the best use of what is in your power, and take the rest as it happens.",
+    "It's not what happens to you, but how you react to it that matters.",
+    "Men are disturbed not by things, but by the opinions about things."
+  ],
+  "apply": [
+    "Before reacting to any frustrating situation, ask: 'Is this within my control?' If it is not — traffic, other people's behaviour, the weather — consciously withdraw your emotional investment and redirect it toward how you will respond.",
+    "When you catch yourself wanting other people's approval or fearing their criticism, notice that you are placing your wellbeing in their hands. Practice caring more about whether your action was genuinely right than whether it was praised.",
+    "Treat every obstacle or inconvenience as an exercise: the worse the condition, the better the training. Epictetus ran his school on this principle — difficulty is not an interruption to philosophical practice but the material it works on.",
+    "Review your daily decisions by asking: 'Am I acting from my own values, or am I being pulled by desire for external reward?' The distinction between acting from character and acting for outcome is the practical heart of Epictetan ethics.",
+    "Read the 'Enchiridion' — it takes under an hour — and pick one paragraph to apply as a concrete experiment for a week. Epictetus's philosophy is meant to be field-tested, not studied at a distance."
+  ],
+  "learnMore": [
+    "Enchiridion (Handbook) by Epictetus (Nicholas White translation, Hackett Publishing, 1983)",
+    "Discourses and Selected Writings by Epictetus (Robert Dobbin translation, Penguin Classics, 2008)",
+    "A Life Worth Living: Albert Camus and the Quest for Meaning by Robert Zaretsky — discusses Epictetan influence on modern thought"
+  ]
+}

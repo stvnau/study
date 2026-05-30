@@ -1,0 +1,58 @@
+{
+  "mentor": "feynman",
+  "lifespan": "1918–1988",
+  "title": "American theoretical physicist",
+  "summary": "Richard Feynman was one of the most brilliant and original theoretical physicists of the twentieth century, awarded the Nobel Prize in Physics in 1965 for his foundational work on quantum electrodynamics. Equally celebrated as an educator, his Feynman Lectures on Physics remain a landmark of scientific pedagogy. He brought to both research and teaching a commitment to honest, first-principles thinking — insisting on understanding things for real rather than knowing the name of things — that has influenced scientists and learners far beyond physics.",
+  "life": [
+    "Richard Phillips Feynman was born on 11 May 1918 in Queens, New York City, to Jewish immigrants of Russian and Polish background. His father Melville was a sales manager who nurtured Richard's curiosity from an early age, teaching him to observe the world carefully and to value questions over labels. Feynman has recalled that his father told him: knowing the name of something in all the world's languages means you know nothing about the thing itself — you only know something about people. This epistemological lesson stayed with him throughout his career.",
+    "He entered MIT in 1935 and completed his undergraduate degree in physics in three years. He then attended Princeton University for his doctorate, completing his PhD in 1942 under John Archibald Wheeler with a thesis on the principle of least action in quantum mechanics — work that introduced the path integral formulation, a new way of calculating quantum mechanical probabilities that would become central to his later Nobel Prize-winning work. During graduate school he married Arlene Greenbaum, who had been diagnosed with tuberculosis; she died in 1945 while he was at Los Alamos.",
+    "Feynman spent the years 1943–1945 at the Los Alamos Laboratory as part of the Manhattan Project, working on the theoretical aspects of nuclear weapons design under Hans Bethe. He was known at Los Alamos both for his remarkable computational ability and for his habit of cracking safes containing classified documents — which he did to demonstrate security vulnerabilities, partly for the pleasure of the problem. After the war he held positions at Cornell (1945–1951) and then Caltech, where he spent the rest of his career. In the late 1940s he developed the diagrammatic notation now called Feynman diagrams, which provided a systematic method for calculating interactions in quantum field theory and transformed the practice of theoretical physics. He shared the 1965 Nobel Prize in Physics with Julian Schwinger and Sin-Itiro Tomonaga for their independent contributions to quantum electrodynamics.",
+    "Feynman delivered the Feynman Lectures on Physics at Caltech between 1961 and 1963, a two-year undergraduate course that was transcribed and published in three volumes (1963–1965). The lectures remain in print and are widely regarded as one of the finest expositions of physics ever produced. He was appointed to the Rogers Commission investigating the Space Shuttle Challenger disaster (1986) and gave one of its most memorable demonstrations: dipping an O-ring in a glass of ice water to show that the material became brittle at low temperatures — demonstrating directly the technical cause of the disaster. His popular books, especially Surely You're Joking, Mr. Feynman! (1985), made him famous far beyond scientific circles. He died on 15 February 1988 in Los Angeles of kidney cancer, aged sixty-nine. His last words, reportedly, were: 'I'd hate to die twice. It's so boring.'"
+  ],
+  "ideas": [
+    {
+      "name": "The Feynman Technique: understanding vs. knowing the name",
+      "detail": "Feynman consistently distinguished between genuinely understanding something and merely knowing what it is called. His test: can you explain it in simple language from first principles, without relying on jargon? If you cannot, you do not really understand it yet. This has become widely known as the Feynman Technique for learning: explain a concept as if to a novice, identify gaps in your explanation, go back to the source material, and repeat."
+    },
+    {
+      "name": "Feynman diagrams and path integrals",
+      "detail": "Feynman's technical contributions to physics include two deeply original formulations: the path integral (or sum-over-histories) approach to quantum mechanics, which calculates quantum probabilities by summing contributions from all possible paths a particle could take, and the Feynman diagram notation, which represents particle interactions as simple line drawings that map directly onto mathematical calculations in quantum field theory. Both transformed how physicists think and calculate."
+    },
+    {
+      "name": "First-principles thinking and intellectual honesty",
+      "detail": "Feynman argued that the first step in physics — and in life — is to not fool yourself, because you are the easiest person to fool. He emphasized going back to basic principles rather than relying on authority or received frameworks. This was both a scientific disposition and an ethical one: he was famously willing to say 'I don't know' and to challenge consensus when the evidence was unclear."
+    },
+    {
+      "name": "The pleasure of finding things out",
+      "detail": "Feynman made a deliberate choice early in his career — during what he called a burnout period at Cornell after the war — to pursue physics purely for the pleasure of it, without worrying about its importance. He discovered this disposition was not a distraction from great work but a precondition of it: his best ideas came when he was playing. He articulated this as a philosophy of intrinsic motivation that has influenced researchers and educators."
+    },
+    {
+      "name": "Scientific integrity and the cargo cult science critique",
+      "detail": "In his 1974 Caltech commencement address, Feynman introduced the concept of 'cargo cult science' — research that has the appearance of scientific practice but lacks its core commitment to honest self-testing and genuine uncertainty. He called on scientists to report all information that might undermine their conclusions, not just what supports them. This standard of scientific integrity — bending over backwards to show where you might be wrong — remains a touchstone in scientific ethics."
+    }
+  ],
+  "works": [
+    "Feynman Lectures on Physics, 3 volumes (with Robert Leighton and Matthew Sands, 1963–1965)",
+    "Surely You're Joking, Mr. Feynman! (as told to Ralph Leighton, 1985)",
+    "What Do You Care What Other People Think? (as told to Ralph Leighton, 1988)",
+    "QED: The Strange Theory of Light and Matter (1985)",
+    "The Character of Physical Law (1965)",
+    "Nobel Prize in Physics (1965, shared with Julian Schwinger and Sin-Itiro Tomonaga)"
+  ],
+  "quotes": [
+    "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+    "I would rather have questions that can't be answered than answers that can't be questioned.",
+    "Study hard what interests you the most in the most undisciplined, irreverent and original manner possible."
+  ],
+  "apply": [
+    "When studying anything new, use the Feynman Technique: write an explanation of the concept as if teaching it to someone with no background. Every point where your explanation becomes vague or you reach for jargon is a gap in your understanding — go back and fill it.",
+    "Practice saying 'I don't know' with comfort. Feynman treated honest uncertainty as a strength, not a weakness. Observe how often you are tempted to project false confidence and resist it.",
+    "Find what you are genuinely curious about and pursue it for the pleasure of it, not for instrumental reasons. Feynman's deliberate choice to work on what delighted him — even if it seemed inconsequential — was the source of his Nobel Prize-winning insights.",
+    "When evaluating any claim — scientific, journalistic, financial, political — ask: what would make this wrong? What evidence has been excluded? The cargo cult science framing is a general tool for spotting motivated reasoning.",
+    "Read Surely You're Joking, Mr. Feynman! before the technical books. It gives you the person — his curiosity, humor, and values — and makes the ideas that follow far more vivid."
+  ],
+  "learnMore": [
+    "Surely You're Joking, Mr. Feynman! by Richard P. Feynman (as told to Ralph Leighton, W.W. Norton, 1985)",
+    "The Pleasure of Finding Things Out by Richard P. Feynman (Perseus Books, 1999)"
+  ]
+}

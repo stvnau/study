@@ -1,0 +1,51 @@
+{
+  "mentor": "socrates",
+  "lifespan": "c. 470–399 BCE",
+  "title": "Athenian philosopher",
+  "summary": "Socrates is one of the founders of Western philosophy, yet he wrote nothing himself — everything we know about him comes through the accounts of others, primarily his students Plato and Xenophon. He spent his life in Athens engaging citizens in rigorous, often uncomfortable philosophical conversation, questioning assumptions about justice, virtue, piety, and knowledge. His trial and execution by Athens on charges of impiety and corrupting the youth, which he accepted with philosophical composure, made him a defining symbol of the examined life and intellectual integrity.",
+  "life": [
+    "Socrates was born around 470 BCE in Athens, the son of Sophroniscus, a stonemason, and Phaenarete, a midwife. He served as an Athenian citizen-soldier and reportedly distinguished himself at the sieges of Potidaea (432 BCE) and Amphipolis (422 BCE) and at the Battle of Delium (424 BCE), where Plato's dialogues describe him retreating with composure while others fled. He married Xanthippe, with whom he had three sons. Ancient sources describe him as physically unremarkable — short, snub-nosed, wide-eyed — and he wore the same plain cloak in all seasons.",
+    "Socrates did not charge fees for his philosophical conversations, distinguishing himself from the Sophists, who were paid teachers of rhetoric and argumentation. He claimed to have no knowledge to impart, only a method of questioning — what later commentators called the elenchus or Socratic method — by which assumptions could be examined, inconsistencies exposed, and genuine thinking provoked. The Oracle at Delphi reportedly declared that no one was wiser than Socrates, and he explained this by saying he alone knew that he knew nothing: his wisdom was the awareness of his own ignorance.",
+    "He engaged anyone who would talk with him: politicians, craftsmen, poets, young aristocrats. These conversations often ended with his interlocutors unable to define what they had assumed they understood — justice, courage, piety, beauty. He was a well-known and controversial figure in Athens long before his trial, having been lampooned in Aristophanes' comedy The Clouds (423 BCE), which depicted him as a Sophist who ran a school for teaching sophistical reasoning. This portrait, which Socrates himself protested was false, may have contributed to popular suspicion of him.",
+    "In 399 BCE, at the age of approximately seventy, Socrates was brought to trial by three Athenians — Meletus, Anytus, and Lycon — on charges of impiety (not acknowledging the gods the city acknowledged and introducing new divine beings) and corrupting the youth. He was found guilty by a jury of approximately 500 citizens. In Plato's Apology — our closest account of the trial — Socrates refuses to abandon his philosophical mission, argues that an unexamined life is not worth living, and proposes as his penalty that he be honored with free meals rather than accepting exile or silence. He was condemned to death and, declining the opportunity to escape arranged by his friend Crito, died by drinking hemlock in the company of his friends, as depicted in Plato's Phaedo. The authenticity of Plato's portraits of Socrates is itself a matter of scholarly debate — the later dialogues in particular represent Plato's own developed philosophy rather than historical reconstruction."
+  ],
+  "ideas": [
+    {
+      "name": "The Socratic method (elenchus)",
+      "detail": "Socrates' primary philosophical contribution was methodological: a form of disciplined questioning that proceeds by testing definitions, exposing contradictions, and following arguments wherever they lead regardless of the discomfort to the interlocutor. The method presupposes that genuine knowledge requires being able to give a coherent account of what one claims to know, not merely to hold an opinion."
+    },
+    {
+      "name": "The examined life",
+      "detail": "In the Apology, Socrates is reported to have said that the unexamined life is not worth living for a human being. This is not a recommendation for paralysis but for intellectual honesty — for interrogating one's beliefs, values, and assumptions rather than living unreflectively on inherited opinions. The examined life is a continuous practice, not a one-time achievement."
+    },
+    {
+      "name": "Virtue as knowledge",
+      "detail": "Socrates argued, consistently across multiple dialogues, that virtue is a form of knowledge — that no one does wrong willingly, but only out of ignorance of what is genuinely good. This 'Socratic paradox' implies that moral education is fundamentally intellectual: improve a person's understanding and their behavior will follow. Evil is always, at its root, a mistake."
+    },
+    {
+      "name": "Epistemic humility — knowing that you do not know",
+      "detail": "The recognition of one's own ignorance — not as an excuse to stop thinking but as the correct starting point for genuine inquiry — was, Socrates argued, the beginning of wisdom. Claiming knowledge one does not have is worse than ignorance, because it forecloses inquiry. The Delphic declaration that Socrates was wisest was explained by him as recognition that he, unlike others, did not believe he knew things he did not know."
+    },
+    {
+      "name": "Care of the soul (psyche)",
+      "detail": "Socrates consistently argued that the most important thing a person can attend to is the state of their soul — their inner character, values, and reasoning — rather than wealth, reputation, or political power. This is the basis on which he justifies his philosophical mission: helping Athenians attend to what actually matters about their lives."
+    }
+  ],
+  "works": [
+    "Socrates wrote nothing; our knowledge of his thought comes primarily through Plato's dialogues (Apology, Crito, Phaedo, Meno, Republic, and many others) and Xenophon's Memorabilia and Symposium"
+  ],
+  "quotes": [
+    "The unexamined life is not worth living. (From Plato's Apology, spoken at Socrates' trial — though the words are Plato's rendering, not a direct transcript)"
+  ],
+  "apply": [
+    "Practice Socratic questioning in conversation: instead of asserting your view immediately, ask clarifying questions about what the other person means and what assumptions underlie their position. You will often learn more than argument would reveal.",
+    "When you hold a strong opinion, try to formulate a precise definition of its central term. Can you say clearly what you mean by justice, fairness, success, or loyalty? The difficulty of this exercise is the beginning of genuine thinking.",
+    "Treat intellectual discomfort as a signal of productive inquiry, not something to avoid. Socrates' interlocutors were often frustrated or embarrassed — that friction was where the thinking happened.",
+    "Separate reputation from character. Socrates was willing to be convicted and executed rather than abandon his convictions — not from stubbornness but from a consistent belief that how you actually live matters more than how you are regarded.",
+    "Read Plato's Apology and Crito as entry points. They are short, direct, and give the clearest sense of Socrates' character — more so than the more technically philosophical dialogues."
+  ],
+  "learnMore": [
+    "The Last Days of Socrates by Plato (Penguin Classics edition, translated by Hugh Tredennick) — contains Apology, Crito, and Phaedo",
+    "Socrates: A Very Short Introduction by C.C.W. Taylor (Oxford University Press)"
+  ]
+}

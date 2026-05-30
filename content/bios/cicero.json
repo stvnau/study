@@ -1,0 +1,60 @@
+{
+  "mentor": "cicero",
+  "lifespan": "106–43 BC",
+  "title": "Roman statesman, orator & philosopher",
+  "summary": "Marcus Tullius Cicero was the greatest orator in Roman history, a successful politician who served as Rome's consul in 63 BC, and the most prolific philosophical writer in Latin. He introduced most of Greek philosophical thought to the Latin-speaking world through his own original synthesis, and his prose style became the standard for formal Latin for centuries. He died defending the Republic he loved against Mark Antony's autocratic ambitions, and his writing on friendship, duty, and the good life has never ceased to be read.",
+  "life": [
+    "Marcus Tullius Cicero was born on 3 January 106 BC in Arpinum, a hill town southeast of Rome. His family was equestrian — respectable but not senatorial, and with no tradition of public office. Arpinum had only recently received full Roman citizenship. This background as a 'new man' (homo novus) — someone without aristocratic ancestors in the Senate — shaped Cicero's entire career: he had to earn everything through ability, rhetoric, and reputation in a system that routinely favoured birth. His father, recognising his intellectual gifts, moved the family to Rome to give Cicero and his brother Quintus the best possible education.",
+    "Cicero studied Greek rhetoric and philosophy under the best available teachers, including the Academic philosophers Philo of Larissa and Antiochus of Ascalon, and the rhetorician Molon of Rhodes. His legal career began spectacularly: in 70 BC he prosecuted the corrupt governor Gaius Verres in a case that destroyed Verres's defence (led by the celebrated Hortensius) before it could even be heard, establishing Cicero as Rome's foremost advocate. His consulship in 63 BC was defined by his suppression of the Catilinarian conspiracy — a plot by the indebted senator Lucius Sergius Catilina to overthrow the Republic through armed insurrection. Cicero's four speeches against Catiline, delivered in the Senate and to the people of Rome, persuaded the Senate to execute the conspirators without trial — a decision that would return to haunt him.",
+    "Cicero's political career was chronically vulnerable to the shifting power dynamics of Rome's late Republic. In 58 BC, the tribune Clodius Pulcher — whom Cicero had offended — pushed through a law that effectively exiled Cicero for the extrajudicial executions of the Catilinarians. He spent eighteen months in miserable exile in Greece before being recalled to a hero's welcome. He aligned himself with Pompey and the Senate against Julius Caesar, and after Caesar's defeat of Pompey and the Pompeians, survived as a private citizen by writing philosophy — producing in a remarkable burst of productivity between 46 and 44 BC most of the major works that survive: 'De Finibus', 'Tusculan Disputations', 'De Natura Deorum', 'De Officiis', and others.",
+    "The assassination of Julius Caesar on the Ides of March 44 BC seemed to Cicero to restore the possibility of the Republic. At age 62, he re-entered active politics with extraordinary energy, delivering fourteen speeches against Mark Antony — the 'Philippics' — which are among the most brilliant and politically dangerous pieces of invective ever composed. He miscalculated: Antony, Octavian, and Lepidus formed the Second Triumvirate, and when they divided up their enemies for proscription (execution and property seizure), Cicero's name was on Antony's list. He was killed on 7 December 43 BC while attempting to flee Italy, his head and hands cut off and displayed on the Rostra in the Forum — the platform from which he had spoken. He was 63.",
+    "Cicero's philosophical legacy is enormous: he essentially created Latin philosophical vocabulary, translating Greek concepts and making them available to centuries of Western writers who could read Latin but not Greek — including most medieval scholars, Renaissance humanists, and early modern thinkers. His 'De Amicitia' on friendship and 'De Officiis' on duty were standard reading for educated Europeans from late antiquity through the eighteenth century. Thomas Jefferson, John Adams, and the Founders of the American Republic read him as a near-contemporary voice on republican government and civic virtue."
+  ],
+  "ideas": [
+    {
+      "name": "Natural Law and Universal Rights",
+      "detail": "Cicero argued, drawing on Stoic philosophy, that there exists a natural law — a moral order embedded in reason itself — prior to and above human legislation. From this he derived the view that certain rights and duties belong to human beings as such, not merely as citizens of particular states. This argument was enormously influential on later theories of natural rights and became foundational for later political philosophy, including that of John Locke."
+    },
+    {
+      "name": "Rhetoric as Civic Duty",
+      "detail": "For Cicero, the orator was not merely a technician of persuasion but the central figure in a functioning republic. The ability to speak persuasively in the service of truth and justice was, in his view, the highest of the practical arts — precisely because in a democracy, public reasoning is how collective decisions get made. He saw philosophical wisdom and rhetorical skill as inseparable ideals."
+    },
+    {
+      "name": "Friendship (Amicitia) as Virtue-Based",
+      "detail": "In 'De Amicitia', Cicero argued through the voice of his friend Laelius that true friendship can exist only between people of good character, and that it is based on mutual recognition of virtue rather than utility or pleasure. Friendships of convenience or interest are not true friendships. This distinction — remarkably consistent with modern psychological research on the depth of relationships — remains one of the most thoughtful treatments of the subject in ancient writing."
+    },
+    {
+      "name": "Duty and the Common Good",
+      "detail": "In 'De Officiis' (On Duties), written in the last months of his life as a letter to his son, Cicero argued that the highest duties are those we owe to the human community, with particular emphasis on the duty to resist tyranny and preserve republican institutions. He argued that apparent conflicts between self-interest and moral duty are resolvable: what truly benefits us in the long run is always aligned with acting justly."
+    },
+    {
+      "name": "Philosophical Eclecticism and the Examined Life",
+      "detail": "Cicero affiliated himself with the Academic school of philosophy but in practice drew from Stoicism, Peripatetics, and others, seeking the most defensible position available on each question rather than mechanically following one school. This eclecticism, combined with his insistence on writing philosophy in Latin for Roman readers, made him the primary conduit for Greek philosophical thought to later Western civilisation."
+    }
+  ],
+  "works": [
+    "Orations: Speeches Against Catiline (63 BC), Philippics Against Antony (44–43 BC), In Defense of Milo, and many others",
+    "De Republica and De Legibus — on republican government and law",
+    "De Amicitia (On Friendship)",
+    "De Officiis (On Duties) — written 44 BC, his most influential philosophical work",
+    "Tusculan Disputations — on Stoic themes including death, grief, and the good life",
+    "De Natura Deorum — on the nature of the gods",
+    "Extensive surviving correspondence, especially Letters to Atticus"
+  ],
+  "quotes": [
+    "Salus populi suprema lex esto. (The welfare of the people shall be the supreme law.)",
+    "O tempora, o mores! (Oh, the times! Oh, the customs!)"
+  ],
+  "apply": [
+    "Read 'De Amicitia' and assess your own friendships honestly: which are based on genuine mutual respect and shared values, and which are primarily instrumental? Cicero's framework helps clarify which relationships are worth investing in deeply.",
+    "When you need to communicate something important to a sceptical audience, study Cicero's method: begin where they are, acknowledge their strongest objections before dismissing them, and construct your argument in a sequence that leads them to your conclusion rather than announcing it at the start.",
+    "Take seriously your obligations to the broader community — not as abstract virtue but as Cicero's practical claim that civic engagement is inseparable from a well-lived life. Even one hour per week of genuinely civic activity connects individual purpose to something larger.",
+    "Practice writing letters of substance — as Cicero wrote to Atticus — that work through ideas in real time rather than polished summaries. The process of articulating your actual thinking to a trusted reader clarifies what you actually believe.",
+    "When facing an ethical dilemma that seems to pit self-interest against what's right, apply Cicero's test from 'De Officiis': ask whether the action is one you would be comfortable describing fully and honestly to a respected person whose judgment you value. The thought experiment almost always clarifies the answer."
+  ],
+  "learnMore": [
+    "Cicero: A Turbulent Life by Anthony Everitt (John Murray, 2001) — accessible and accurate biography",
+    "De Officiis (On Duties) by Cicero (P.G. Walsh translation, Oxford World's Classics, 2000)",
+    "Cicero: The Life and Times of Rome's Greatest Politician by Anthony Everitt — also cited above; supplemented by Robert Harris's Cicero trilogy for narrative context"
+  ]
+}

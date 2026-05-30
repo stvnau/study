@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — The Personal Development Daily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:6px;">
+  <div class="frontgrid">
+    <div class="lead">
+      <div class="kicker" id="leadKicker">Today's Training</div>
+      <h2 class="headline" id="leadHeadline">Sit with a master this morning</h2>
+      <p class="dek" id="leadDek">Choose a discipline and step into a live lesson, roleplay, or debate — guided by the greatest minds in history.</p>
+      <p class="prose dropcap" id="leadBody">Every session here is a conversation. Pick the skill you want to sharpen, choose a mentor — a Stoic emperor, a wartime orator, a master strategist, a restless polymath — and begin. They will teach, spar, run scenarios, critique your attempts, and hand you something to carry into your real day.</p>
+      <div class="row">
+        <a class="btn primary" id="beginBtn" href="#">Begin today's session →</a>
+        <a class="btn ghost" href="/creed.html">Read the daily creed</a>
+        <a class="btn ghost" href="/library.html">Open the library</a>
+        <a class="btn ghost" href="/mentors.html">Meet the mentors</a>
+      </div>
+    </div>
+
+    <aside>
+      <div class="whatsnews">
+        <div class="hd">What&rsquo;s News</div>
+        <ul>
+          <li><b>Your Streak</b><span id="streakLine">No sessions logged yet — start one today.</span></li>
+          <li><b>Mentor of the Day</b><span id="motd">—</span></li>
+          <li><b>Quick Start</b>
+            <div class="stack" style="margin-top:8px;">
+              <a class="btn sm ghost" href="/area.html?area=debating&mode=spar">Debate an opponent</a>
+              <a class="btn sm ghost" href="/area.html?area=leadership&mode=roleplay">Leadership roleplay</a>
+              <a class="btn sm ghost" href="/area.html?area=confidence&mode=daily">Daily confidence rep</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <div class="section-label"><span class="diamond">◆</span> The Disciplines <span class="diamond">◆</span></div>
+  <div class="deck-grid" id="disciplines"></div>
+</main>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script src="/js/hub.js"></script>
+</body>
+</html>

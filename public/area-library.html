@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+<style>
+  .principle { border-top: 1px solid var(--rule); padding: 18px 0; }
+  .principle:first-of-type { border-top: 1px solid var(--ink); }
+  .principle .pt { font-family: var(--serif-display); font-weight: 800; font-size: 22px; margin: 0 0 4px; }
+  .principle .ps { font-style: italic; color: var(--ink-dim); margin: 0 0 8px; }
+  .practice { font-family: var(--sans); font-size: 14px; background: #efece4; border-left: 3px solid var(--accent); padding: 9px 13px; margin-top: 10px; }
+  .practice b { letter-spacing: .06em; text-transform: uppercase; font-size: 11px; color: var(--accent); }
+  .teaching { border: 1px solid var(--rule); padding: 18px 20px; margin-bottom: 0; }
+  .teaching .tm { font-family: var(--sans); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .teaching .tt { font-family: var(--serif-display); font-weight: 800; font-size: 20px; margin: 3px 0 8px; }
+  .teaching .ta { font-family: var(--sans); font-size: 13px; color: var(--ink-dim); margin-top: 9px; }
+  .colcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap: 0; }
+  .colcards > * { border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+</style>
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:14px;">
+  <p class="small"><a href="/library.html">← The Library</a></p>
+  <div class="kicker" id="kicker">Discipline</div>
+  <h2 class="headline" id="name">Loading…</h2>
+  <p class="dek" id="dek"></p>
+  <p class="prose dropcap narrow" id="intro" style="margin-left:0;"></p>
+
+  <div class="row" style="margin:14px 0 4px;">
+    <a class="btn primary sm" id="practiceLink" href="#">Practise this live →</a>
+    <a class="btn ghost sm" href="/library.html">Browse the lives</a>
+  </div>
+
+  <div class="section-label"><span class="diamond">◆</span> Key Principles <span class="diamond">◆</span></div>
+  <div id="principles"></div>
+
+  <div class="section-label"><span class="diamond">◆</span> From the Mentors <span class="diamond">◆</span></div>
+  <div class="colcards" id="teachings"></div>
+</main>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script>
+const areaId = new URLSearchParams(location.search).get("area") || "sales";
+STVN.renderChrome({ active: areaId });
+
+(async function () {
+  let d;
+  try {
+    const r = await fetch("/api/library/" + areaId);
+    if (r.status === 401) { location.href = "/login.html"; return; }
+    d = await r.json();
+  } catch (e) { document.getElementById("name").textContent = "Could not load this library."; return; }
+
+  document.title = "STVN — " + d.name + " Library";
+  document.getElementById("kicker").textContent = d.kicker;
+  document.getElementById("name").textContent = d.name;
+  document.getElementById("dek").textContent = d.dek;
+  document.getElementById("intro").textContent = d.intro;
+  document.getElementById("practiceLink").href = "/area.html?area=" + areaId;
+
+  document.getElementById("principles").innerHTML = (d.principles || []).map(p => `
+    <div class="principle">
+      <p class="pt">${STVN.escapeHtml(p.title)}</p>
+      <p class="ps">${STVN.escapeHtml(p.summary)}</p>
+      <p>${STVN.escapeHtml(p.detail)}</p>
+      ${p.practice ? `<div class="practice"><b>Practice</b><br>${STVN.escapeHtml(p.practice)}</div>` : ""}
+    </div>`).join("");
+
+  document.getElementById("teachings").innerHTML = (d.teachings || []).map(t => {
+    const name = STVN.escapeHtml(t.mentorName || t.mentor);
+    const link = t.hasBio ? ` · <a href="/mentor.html?id=${t.mentor}">life</a>` : "";
+    return `<div class="teaching">
+      <div class="tm">${name}${link}</div>
+      <div class="tt">${STVN.escapeHtml(t.title)}</div>
+      <div>${STVN.escapeHtml(t.lesson)}</div>
+      ${t.application ? `<div class="ta">→ ${STVN.escapeHtml(t.application)}</div>` : ""}
+      <div style="margin-top:12px;"><a class="btn sm ghost" href="/area.html?area=${areaId}&mentor=${t.mentor}">Study with ${name.split(" ")[0]} →</a></div>
+    </div>`;
+  }).join("");
+})();
+</script>
+</body>
+</html>

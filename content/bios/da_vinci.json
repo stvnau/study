@@ -1,0 +1,57 @@
+{
+  "mentor": "da_vinci",
+  "lifespan": "1452–1519",
+  "title": "Florentine polymath",
+  "summary": "Leonardo da Vinci was a painter, sculptor, architect, engineer, anatomist, botanist, geologist, and musician whose extraordinary range of interests and capacities has made his name synonymous with Renaissance genius. His surviving notebooks — over 7,000 pages — reveal a mind driven by insatiable curiosity about every aspect of the natural and human world. While many of his scientific and engineering ideas were never built or published in his lifetime, his paintings, including the Mona Lisa and The Last Supper, are among the most studied works in the history of art.",
+  "life": [
+    "Leonardo was born on 15 April 1452 in Vinci, a small town in Tuscany, the illegitimate son of Ser Piero da Vinci, a Florentine notary, and a peasant woman named Caterina. His illegitimate status barred him from following his father into the notarial profession and, some historians argue, left him free from the conventions of formal humanist education — he had no Latin or Greek and was largely self-taught, approaching the world through observation rather than received authority. At around age fourteen he was apprenticed to the sculptor and painter Andrea del Verrocchio in Florence, where he was trained in painting, sculpture, and the technical arts.",
+    "Leonardo worked in Florence until around 1481–82, producing early masterworks including the Annunciation (c. 1472–1475) and Adoration of the Magi (begun 1481, left unfinished). He then moved to Milan, where he served Ludovico Sforza, Duke of Milan, for approximately seventeen years. In a famous letter to Ludovico he offered his services primarily as a military engineer — listing his capabilities in bridge-building, siege weapons, naval warfare, and artillery — mentioning his painting ability almost as an afterthought. In Milan he painted The Virgin of the Rocks (two versions, c. 1483–1486 and c. 1495–1508), worked on the monumental clay model for the Sforza horse (the bronze casting was never completed; the clay model was eventually destroyed), and painted The Last Supper (c. 1495–1498) in the refectory of Santa Maria delle Grazie.",
+    "The French invasion of Milan in 1499 ended his Sforza employment and began a peripatetic final two decades. He returned briefly to Florence, where he painted the Mona Lisa (c. 1503–1519) and the Battle of Anghiari mural (now lost). He worked for Cesare Borgia as a military engineer (1502–1503) — his contemporary Machiavelli was Borgia's secretary during overlapping periods. He returned to Milan, then worked in Rome under the patronage of Giuliano de' Medici (1513–1516). In 1516 King Francis I of France invited him to live at the Château du Clos Lucé near Amboise, providing him with a generous pension in exchange for the pleasure of his conversation. He lived there until his death on 2 May 1519. He is buried at the Collegiate Church of Saint-Florentin in Amboise.",
+    "Leonardo's notebooks, kept in mirror-written Italian, document investigations into anatomy (he is estimated to have dissected thirty or more human corpses, producing detailed anatomical drawings of unprecedented accuracy), fluid dynamics, optics, geology, botany, cartography, mechanics, and flight. He designed machines including an early tank, an aerial screw (helicopter precursor), an ornithopter, and numerous hydraulic devices, most of which were never built. He never published his scientific work, and his notebooks were dispersed after his death, meaning his scientific discoveries had no direct influence on the development of science — many were rediscovered independently by later scientists. Their value today is as a record of an extraordinary mind in process."
+  ],
+  "ideas": [
+    {
+      "name": "Saper vedere — knowing how to see",
+      "detail": "Leonardo believed that the foundation of all his work — painting, anatomy, engineering — was the ability to look with genuine attention and without preconception. He spent extraordinary time simply observing: the movement of water, the way light fell across a face, the mechanics of a bird's wing. 'Knowing how to see' was for him not a passive activity but a rigorous discipline of trained perception."
+    },
+    {
+      "name": "The unity of art and science",
+      "detail": "Leonardo did not experience his painting and his scientific investigations as separate activities — both were expressions of a single drive to understand and represent the natural world truthfully. His anatomical studies made his figures more accurate; his understanding of optics informed his use of sfumato (the soft, smoke-like tonal gradations in his paintings). For Leonardo, visual art required scientific understanding and vice versa."
+    },
+    {
+      "name": "Observation over authority",
+      "detail": "Trained without Latin and therefore without direct access to classical texts, Leonardo developed an empirical disposition by necessity and by temperament. He described himself as a disciple of experience rather than of books, and consistently checked received wisdom against direct observation — correcting classical anatomical descriptions when his dissections revealed them to be wrong. This anticipates the scientific method as later formalized."
+    },
+    {
+      "name": "Embracing incompletion and process",
+      "detail": "Leonardo left a remarkable number of works unfinished — the Adoration of the Magi, the Sforza horse, the Battle of Anghiari, multiple commissioned paintings. His notebooks suggest he was more interested in the process of investigation than in delivered outputs. While this frustrated his patrons, it reflects a genuine intellectual commitment to inquiry as ongoing rather than conclusive."
+    },
+    {
+      "name": "Interdisciplinary cross-pollination",
+      "detail": "Leonardo's most original ideas often arose from applying insights from one domain to another: the principles of fluid dynamics to blood circulation, the mechanics of bird flight to human-powered machines, the structure of the human body to architectural proportions. His notebooks are full of analogical thinking across domains — a methodological habit that modern creativity researchers recognize as a key driver of innovation."
+    }
+  ],
+  "works": [
+    "Mona Lisa (c. 1503–1519, Louvre, Paris)",
+    "The Last Supper (c. 1495–1498, Santa Maria delle Grazie, Milan)",
+    "Vitruvian Man (c. 1490, Gallerie dell'Accademia, Venice)",
+    "The Virgin of the Rocks (two versions, c. 1483–1508, Louvre and National Gallery London)",
+    "Anatomical drawings and notebooks (c. 1487–1519, dispersed across collections including Royal Collection Trust and Biblioteca Ambrosiana)",
+    "Salvator Mundi (c. 1499–1510, attribution subject to ongoing scholarly debate)"
+  ],
+  "quotes": [
+    "Learning never exhausts the mind.",
+    "Simplicity is the ultimate sophistication."
+  ],
+  "apply": [
+    "Carry a notebook and develop the habit of drawing or writing down what you actually observe, not what you expect to see. Leonardo's notebooks were not archives of finished thoughts but tools for developing perception.",
+    "When working on any problem, deliberately seek analogies in unrelated fields. Ask: where else does nature solve a version of this problem? What can fluid mechanics tell me about information flow? Cross-domain thinking was Leonardo's core method.",
+    "Give yourself permission to leave investigations open and unresolved. Leonardo's incomplete works were not failures — they represented a refusal to close off inquiry prematurely. Some problems deserve sustained attention rather than rapid resolution.",
+    "Develop visual literacy: practice actually looking at paintings, natural phenomena, or technical objects with sustained attention. The ability to see accurately is a trainable skill.",
+    "Read Walter Isaacson's biography — it is thoroughly researched and makes the notebooks accessible, connecting Leonardo's scientific and artistic work into a coherent picture of how his mind actually operated."
+  ],
+  "learnMore": [
+    "Leonardo da Vinci by Walter Isaacson (Simon & Schuster, 2017)",
+    "Leonardo da Vinci: The Complete Paintings by Frank Zöllner (Taschen)"
+  ]
+}

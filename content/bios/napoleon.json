@@ -1,0 +1,57 @@
+{
+  "mentor": "napoleon",
+  "lifespan": "1769–1821",
+  "title": "French military commander and emperor",
+  "summary": "Napoleon Bonaparte rose from modest origins in Corsica to become the dominant military and political figure of his era, reshaping France and Europe through a combination of military genius, administrative reform, and relentless ambition. His campaigns transformed the conduct of warfare; his legal and institutional reforms — the Napoleonic Code, the prefectural system, the Bank of France, the lycée — left permanent marks on France and on territories across Europe. His story is also one of overreach and catastrophe, offering lessons in both brilliant leadership and fatal hubris.",
+  "life": [
+    "Napoléon Bonaparte was born on 15 August 1769 in Ajaccio, Corsica, just over a year after France acquired the island from the Republic of Genoa. His family was of minor Corsican-Italian nobility. He was sent to mainland France for schooling at age nine, attending military school at Brienne-le-Château and then the École Militaire in Paris, from which he graduated in 1785 as a second lieutenant of artillery. He was an outsider in the French officer corps — Corsican, with a strong accent, and of modest means — and he read voraciously, including Rousseau, Plutarch, and military history.",
+    "The French Revolution transformed Napoleon's prospects. The emigration of aristocratic officers opened rapid advancement to talented commoners and minor nobility. He came to national attention at the Siege of Toulon (1793), where his artillery strategy contributed decisively to the recapture of the city from British-backed royalist forces; he was promoted to brigadier general at age twenty-four. After a brief political setback under Thermidorian reaction, he was given command of the Army of Italy (1796), where his campaigns against Austrian and Piedmontese forces demonstrated his signature approach: speed, concentration of force, and the ability to strike at the hinge between separated enemy armies. He returned from the Egyptian expedition (1798–1799) — militarily inconclusive but culturally significant, with the Institut d'Égypte's scientific work and the discovery of the Rosetta Stone — to participate in the Coup of 18 Brumaire (November 1799), which made him First Consul.",
+    "As First Consul and then Emperor (crowned 1804), Napoleon oversaw a sweeping reorganization of French society and the state. The Napoleonic Code (1804) unified and rationalized French civil law, eliminating feudal remnants and enshrining principles of legal equality and property rights that influenced legal systems across Europe, Latin America, and beyond. He created the lycée system for secondary education, the Légion d'honneur, the Bank of France, and the prefectural administrative structure still used today. His military campaigns during this period — Austerlitz (1805), Jena (1806), Wagram (1809) — represent the peak of his generalship, consistently defeating coalition armies that outnumbered him by exploiting superior strategic and tactical flexibility.",
+    "The arc of overextension began with the Peninsular War (from 1808), where French forces became entangled in a grinding guerrilla conflict in Spain and Portugal that tied down hundreds of thousands of troops. The disastrous invasion of Russia in 1812 — launched with around 600,000 men, ending with perhaps one-tenth of that number returning — shattered the Grande Armée. Allied coalitions pressed the advantage; Paris fell in 1814 and Napoleon abdicated, being exiled to the island of Elba. He escaped in March 1815, raised an army, and ruled for the Hundred Days before final defeat at the Battle of Waterloo (18 June 1815) against the Duke of Wellington and Prussian forces under Blücher. He was exiled to the remote South Atlantic island of Saint Helena, where he died on 5 May 1821, aged fifty-one. The cause of death remains debated — stomach cancer is the most accepted diagnosis, though arsenic poisoning has also been proposed."
+  ],
+  "ideas": [
+    {
+      "name": "The central position and concentration of force",
+      "detail": "Napoleon's tactical and operational genius rested on positioning his army between divided enemy forces and defeating each in detail before they could unite. Rather than matching enemy strength everywhere, he concentrated superior force at a decisive point — the 'strategy of the central position' — multiplying the effect of his numbers."
+    },
+    {
+      "name": "Speed and initiative as force multipliers",
+      "detail": "Napoleon's armies famously marched faster than their opponents expected, enabling him to appear at decisive points before the enemy was prepared. He understood that speed confuses, disrupts, and demoralizes. He kept initiative rather than reacting, constantly forcing opponents to respond to him rather than dictating the terms of engagement."
+    },
+    {
+      "name": "Meritocracy and institutional design",
+      "detail": "Napoleon replaced birth-based privilege with merit as the organizing principle of the French state and army. Officers rose through demonstrated competence; the Napoleonic Code removed legal distinctions of class. His institutional reforms were explicitly designed to align incentives — creating systems where talented people of any origin could rise and therefore would give their best."
+    },
+    {
+      "name": "The moral is to the physical as three to one",
+      "detail": "Napoleon emphasized the psychological dimension of warfare, arguing that morale, confidence, and willpower outweigh material factors by a ratio he placed at three to one. He cultivated his soldiers' morale relentlessly, knowing their names, granting personal recognition, and projecting an aura of invincibility. Leadership of human beings, he understood, is fundamentally about what they believe."
+    },
+    {
+      "name": "Administrative centralization and state capacity",
+      "detail": "Napoleon recognized that military power rested on a functioning state: reliable taxation, accurate records, trained administrators, and enforceable laws. His creation of the prefectural system, modernized tax collection, and the Bank of France were not incidental to his campaigns but enabling conditions for them — a lesson in the relationship between institutional capacity and strategic power."
+    }
+  ],
+  "works": [
+    "The Napoleonic Code (Code civil des Français, 1804) — unified French civil law",
+    "Military campaigns of Italy (1796–1797), Egypt (1798–1799), Austerlitz (1805), Jena (1806), Wagram (1809)",
+    "Establishment of the Légion d'honneur (1802)",
+    "Foundation of the lycée secondary school system",
+    "Establishment of the Bank of France (1800)",
+    "Maxims of War (Maximes de guerre) — compiled from his correspondence and dicta"
+  ],
+  "quotes": [
+    "In war, the moral is to the physical as three is to one.",
+    "A leader is a dealer in hope."
+  ],
+  "apply": [
+    "Concentrate your effort at the decisive point rather than spreading yourself thin. Napoleon's central insight — that concentration beats dispersion — applies to attention, resources, and energy in everyday work.",
+    "Act faster than your environment expects. Deadlines and decision points are often more flexible than they appear; moving with speed and decisiveness can change the entire shape of a problem.",
+    "Build systems that reward merit honestly. Whether you manage a team or a household, aligning effort with recognition and advancement is both just and practically effective.",
+    "Invest in the morale of people you lead. Napoleon's care for his soldiers' sense of dignity, belonging, and recognition was not sentimental — it was his highest-leverage leadership activity.",
+    "Study his downfall as carefully as his victories. The Russian campaign and the Peninsular War illustrate the costs of overconfidence, of underestimating an enemy's will to resist, and of extending commitments beyond logistical reality."
+  ],
+  "learnMore": [
+    "Napoleon: A Life by Andrew Roberts (Viking, 2014)",
+    "The Cambridge Companion to Napoleon edited by David Bell"
+  ]
+}

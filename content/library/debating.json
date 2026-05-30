@@ -1,0 +1,74 @@
+{
+  "area": "debating",
+  "intro": "Great debating is not the art of winning arguments — it is the art of advancing truth and moving minds through the disciplined use of reason, evidence, and rhetoric. The best debaters are formidable because they have genuinely studied both sides, they understand the strongest version of the opposing view, and they know how to expose the precise point where that view fails. Debate is a thinking sport: speed matters less than clarity, volume matters less than precision, and aggression matters less than the ability to make the audience feel that you are the calmest, most honest person in the room.",
+  "principles": [
+    {
+      "title": "Steel-Man Before You Argue",
+      "summary": "Understand the strongest version of the opposing argument before you attempt to refute it.",
+      "detail": "Attacking a weakened version of an opponent's position (the straw man) is rhetorically satisfying but intellectually dishonest and easily exposed. The far more powerful move is to demonstrate that you have genuinely understood the best form of the opposing view — and then shown why it still fails. This builds enormous credibility with the audience and unsettles opponents who expected easy attacks.",
+      "practice": "Take a position you currently hold. Write the strongest possible one-paragraph case against it, trying to make it genuinely persuasive. Then identify exactly where and why it still goes wrong."
+    },
+    {
+      "title": "Control the Frame",
+      "summary": "The side that defines the terms of the debate usually wins it.",
+      "detail": "Before engaging on substance, establish the criteria for what a good argument looks like in this context, and what the central question actually is. An opponent who accepts your framing is already arguing on your terrain. This requires noticing when a debate has been framed against you and explicitly reframing it — not by dodging, but by explaining why the better question is a different one.",
+      "practice": "In your next disagreement, pause before responding and ask yourself: whose frame am I about to accept? If it is not yours, state the reframe explicitly before making any substantive point."
+    },
+    {
+      "title": "Concede Cleanly to Win Big",
+      "summary": "Strategic concession of minor points makes your core argument dramatically more credible.",
+      "detail": "Audiences and opponents both know when you are refusing to acknowledge a good point out of competitive stubbornness. The debater who says 'That is a fair point — and here is why it does not change the conclusion' signals confidence, intellectual honesty, and command of the full picture. Clean concessions also prevent opponents from spending time on points that are not the crux, because you have removed them from contention.",
+      "practice": "In a debate this week, consciously find one thing your opponent says that has genuine merit. Acknowledge it explicitly before you move on. Notice whether this weakens or strengthens your overall position."
+    },
+    {
+      "title": "Attack the Argument, Not the Person",
+      "summary": "Ad hominem is the debate equivalent of fouling in sport — it signals you cannot win on the merits.",
+      "detail": "Personal attacks, dismissive tones, and appeals to the speaker's character rather than their argument all signal weakness to intelligent audiences. They also tend to generate sympathy for the person being attacked. The most devastating form of debate is to treat an opponent with complete respect while methodically dismantling what they have said. The contrast between the courtesy and the intellectual destruction is its own form of rhetoric.",
+      "practice": "In your next heated debate, adopt a strict personal rule: no comment about the person, only about the argument. Notice how this changes the quality of your thinking."
+    },
+    {
+      "title": "The Best Response Is Often a Question",
+      "summary": "A well-placed question is more powerful than a well-constructed counter-argument.",
+      "detail": "Questions force the opponent to commit to a position, expose hidden premises, and reveal internal contradictions — all without giving them anything to attack back. A question also invites the audience to notice the problem rather than simply being told about it, which is far more persuasive. The Socratic tradition understood this: refutation through elicitation is more durable than refutation through assertion.",
+      "practice": "Prepare three questions you could use to expose the central weakness of an argument you frequently face. Practise asking them calmly and waiting for the answer."
+    },
+    {
+      "title": "Evidence Has a Hierarchy",
+      "summary": "Not all evidence is equal, and knowing the hierarchy is a competitive advantage.",
+      "detail": "Anecdote is weakest; systematic data is stronger; replication across contexts is stronger still; logical necessity is strongest of all. When an opponent cites a single example, point to the data. When they cite data, question the methodology. When they make a logical claim, test the premise. Being fluent in this hierarchy lets you engage at exactly the right level and avoid being swayed by compelling but weak forms of evidence.",
+      "practice": "Audit the evidence you regularly use in your most common arguments. Classify each piece by type. Identify where you are relying on anecdote when stronger evidence might exist."
+    },
+    {
+      "title": "Presence Wins Undecided Audiences",
+      "summary": "Delivery and physical presence influence persuasion more than most debaters want to admit.",
+      "detail": "Undecided audiences — the ones who actually matter — are judging both the content and the person presenting it. A debater who speaks slowly and clearly, who holds eye contact with the audience rather than the opponent, who appears unrattled under pressure, and who uses silence as punctuation will be perceived as more credible even when the logical content is equal. This is not superficial — it is how human persuasion actually works.",
+      "practice": "Record yourself making a two-minute argument on any topic. Watch it back with the sound off. Note what your body language communicates about your certainty."
+    }
+  ],
+  "teachings": [
+    {
+      "mentor": "socrates",
+      "title": "The Elenchus: Refutation Through Dialogue",
+      "lesson": "Socrates developed the method of philosophical cross-examination — the elenchus — as the primary tool for testing ideas. He would ask a speaker to define their terms, then probe the definition with counterexamples until the speaker's own reasoning exposed its inconsistencies. He did not argue against people so much as invite them to argue against themselves. The power of this approach was that the refutation came from within, making it nearly impossible to dismiss.",
+      "application": "In your next debate, instead of immediately counter-arguing, ask your opponent to define their key term precisely, then ask whether their conclusion still follows from that definition."
+    },
+    {
+      "mentor": "cicero",
+      "title": "The Five Canons and Why They Matter",
+      "lesson": "Cicero's systematic treatment of rhetoric identified five canons — invention (finding arguments), arrangement (ordering them), style (expressing them), memory (command of the material), and delivery (presentation). He argued that neglecting any one of these creates a gap that will be exploited. Modern debaters often excel at invention but neglect arrangement, or they have compelling delivery but thin evidence. Cicero's framework is a complete checklist for debate preparation.",
+      "application": "Before your next important argument, run through all five canons as a preparation checklist — do you have the arguments, have you ordered them, are you expressing them well, do you have command of the material, and have you practised the delivery?"
+    },
+    {
+      "mentor": "lincoln",
+      "title": "The Plain Case Is the Strongest Case",
+      "lesson": "Lincoln's rhetorical genius lay in radical simplicity. In an era of florid oratory, he built arguments from first principles in language anyone could follow. His approach to the Lincoln-Douglas debates was to reduce complex legal and moral questions to their irreducible logic, then ask his audiences to follow that logic to its conclusion. He understood that complexity often serves the person who benefits from confusion. Clarity is not a concession to a simple audience — it is a mark of complete command.",
+      "application": "Take the argument you are most proud of and restate it as you would explain it to a thoughtful fifteen-year-old. If you cannot, you do not yet fully understand it."
+    },
+    {
+      "mentor": "churchill",
+      "title": "Rhythm and Repetition as Weapons",
+      "lesson": "Churchill understood that memorable arguments are not just logically sound — they are rhythmically structured. He used parallel construction, the rule of three, and strategic repetition to drive points into the mind of the listener so that they survived beyond the debate itself. A point that is remembered has influence long after a debate ends; a brilliant point that is forgotten has none. He treated the ear as an organ of persuasion alongside the intellect.",
+      "application": "Take your single most important argument and rewrite it in three parallel sentences of roughly equal length and rhythm. Say it aloud until it sounds inevitable."
+    }
+  ]
+}

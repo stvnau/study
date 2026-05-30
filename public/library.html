@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — The Library</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:14px;">
+  <div class="kicker">Reference</div>
+  <h2 class="headline">The Library</h2>
+  <p class="dek narrow" style="margin-left:0;">Key principles for each discipline, the teachings of the mentors who embodied them, and the lives of the figures themselves — a standing reference to study between sessions.</p>
+
+  <div class="section-label"><span class="diamond">◆</span> By Discipline <span class="diamond">◆</span></div>
+  <div class="deck-grid" id="areas"></div>
+
+  <div class="section-label"><span class="diamond">◆</span> The Lives <span class="diamond">◆</span></div>
+  <p class="small muted" style="margin-top:-6px;">Delve into the life and mind of each mentor — origins, ideas, works, and how to bring their wisdom into your day.</p>
+  <div class="mentor-grid" id="lives"></div>
+</main>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script>
+STVN.renderChrome({ active: "library" });
+const GROUP_ORDER = ["Stoics", "Orators & statesmen", "Strategists", "Thinkers & polymaths"];
+
+(async function () {
+  let data;
+  try { data = await (await fetch("/api/library")).json(); }
+  catch (e) { document.getElementById("areas").innerHTML = '<p class="muted">Could not load the library.</p>'; return; }
+
+  document.getElementById("areas").innerHTML = data.areas.map(a => `
+    <a class="story" href="/area-library.html?area=${a.id}">
+      <div class="kicker">${STVN.escapeHtml(a.kicker)}</div>
+      <div class="headline">${STVN.escapeHtml(a.name)}</div>
+      <div class="dek">${STVN.escapeHtml(a.dek)}</div>
+      <div class="more">${a.principleCount} principles · ${a.teachingCount} teachings →</div>
+    </a>`).join("");
+
+  const lives = data.lives.slice().sort((x,y) =>
+    GROUP_ORDER.indexOf(x.group) - GROUP_ORDER.indexOf(y.group));
+  document.getElementById("lives").innerHTML = lives.map(m => `
+    <div class="mentor">
+      <p class="group-tag">${STVN.escapeHtml(m.group)}</p>
+      <p class="name">${STVN.escapeHtml(m.name)}</p>
+      <p class="era">${STVN.escapeHtml(m.era)}</p>
+      <p class="blurb">${STVN.escapeHtml(m.blurb)}</p>
+      <div style="margin-top:12px;">
+        ${m.hasBio
+          ? `<a class="btn sm" href="/mentor.html?id=${m.id}">Read the life →</a>`
+          : `<span class="badge">Biography coming soon</span>`}
+      </div>
+    </div>`).join("");
+})();
+</script>
+</body>
+</html>

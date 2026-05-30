@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:14px;">
+  <div class="kicker" id="aKicker">Discipline</div>
+  <h2 class="headline" id="aName">Loading…</h2>
+  <p class="dek" id="aDek"></p>
+
+  <div class="studio">
+    <div class="panel">
+      <h3>Mode</h3>
+      <select id="modeSel"></select>
+      <p class="small muted" id="modeDesc" style="margin-top:-8px;"></p>
+
+      <h3>Mentor</h3>
+      <select id="mentorSel"></select>
+      <p class="small muted" id="mentorDesc" style="margin-top:-8px;"></p>
+
+      <div class="rule"></div>
+      <button class="btn ghost sm" id="newBtn" style="width:100%;justify-content:center;">↻ New session</button>
+      <p class="small muted" style="margin-top:14px;">
+        Tip: in <b>Roleplay</b>, type <b>COACH</b> at any time to step out and get feedback, then resume the scene.
+      </p>
+    </div>
+
+    <div class="room">
+      <div class="messages" id="messages"></div>
+      <div class="starter-row" id="starters"></div>
+      <div class="composer">
+        <textarea id="input" placeholder="Write your message…  (Enter to send, Shift+Enter for a new line)"></textarea>
+        <button class="btn primary" id="sendBtn">Send</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script src="/js/area.js"></script>
+</body>
+</html>

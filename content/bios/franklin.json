@@ -1,0 +1,58 @@
+{
+  "mentor": "franklin",
+  "lifespan": "1706–1790",
+  "title": "American statesman, scientist, and writer",
+  "summary": "Benjamin Franklin was one of the most versatile and consequential figures of the eighteenth century: printer, author, scientist, inventor, diplomat, and Founding Father. He was largely self-educated, yet he made genuine contributions to the scientific understanding of electricity, founded enduring civic institutions in Philadelphia, played a pivotal diplomatic role in securing French support for American independence, and helped draft the Declaration of Independence and the Constitution. His Autobiography remains one of the most widely read accounts of self-improvement ever written.",
+  "life": [
+    "Benjamin Franklin was born in Boston on 17 January 1706, the fifteenth of seventeen children of Josiah Franklin, a soap and candle maker, and Abiah Folger. He received only two years of formal schooling before being put to work in his father's shop; at age twelve he was apprenticed to his older brother James, a printer. He educated himself voraciously — borrowing books, reading at night, practicing writing by imitating essays in the Spectator. At seventeen, after a conflict with James, he ran away to Philadelphia, arriving in 1723 with very little money. His energy, skill as a printer, and talent for self-promotion brought him rapid success.",
+    "Franklin established his own printing shop in Philadelphia by 1728, published the Pennsylvania Gazette from 1729, and launched Poor Richard's Almanack in 1732, which he wrote and published annually for twenty-six years under the pseudonym 'Richard Saunders.' The almanac was enormously popular and made Franklin financially comfortable enough, by his early forties, to retire from active business and pursue science and public affairs. He was a relentless civic organizer: he founded the Junto discussion club (1727), the Library Company of Philadelphia (1731), a volunteer fire company (1736), the American Philosophical Society (1743), the Pennsylvania Hospital (1751), and what became the University of Pennsylvania (1751).",
+    "His scientific work on electricity, conducted in the late 1740s and 1750s, earned him international fame. His experiments demonstrated that lightning is electrical in nature (confirmed by his proposed experiment of flying a kite in a thunderstorm, conducted in 1752) and led directly to his invention of the lightning rod, which saved countless buildings and ships. He was elected a Fellow of the Royal Society in 1756 and received honorary degrees from Harvard, Yale, William & Mary, Oxford, and St Andrews. He also invented bifocal glasses, the flexible urinary catheter, and the Franklin stove, though he refused to patent his inventions, believing they should benefit everyone.",
+    "From 1757 Franklin spent most of his time in Britain and France as a colonial and then American representative. He served as colonial agent for Pennsylvania, Georgia, New Jersey, and Massachusetts, working for years to persuade Britain to treat the colonies fairly. After the failure of these efforts he returned to Philadelphia in 1775, was appointed to the Continental Congress, and served on the committee that drafted the Declaration of Independence. His most consequential diplomatic achievement was securing the alliance with France (1778) that proved essential to American victory in the Revolutionary War. He returned to the United States in 1785, helped draft the Constitution at the Constitutional Convention (1787), and continued writing his Autobiography — which he never completed — until his death on 17 April 1790, at the age of eighty-four. His funeral was attended by an estimated 20,000 people."
+  ],
+  "ideas": [
+    {
+      "name": "Systematic self-improvement",
+      "detail": "Franklin famously devised a project for achieving moral perfection by identifying thirteen virtues — including temperance, order, frugality, industry, sincerity, and humility — and systematically practicing one per week while tracking failures in a small notebook. He was frank about not achieving perfection but argued the attempt made him a better person than he would otherwise have been. His approach is an early systematic methodology for behavior change."
+    },
+    {
+      "name": "Civic pragmatism",
+      "detail": "Franklin believed that abstract principles were worth little unless translated into practical institutions. Every problem he identified — inadequate fire response, insufficient books, poor street lighting, lack of a hospital — he addressed by organizing people and resources. He was a founder of institutions precisely because he understood that individual virtue without collective infrastructure accomplishes little."
+    },
+    {
+      "name": "The value of frugality, industry, and earned independence",
+      "detail": "Franklin's economic philosophy, scattered through Poor Richard's Almanack and his Autobiography, holds that financial independence — achieved through hard work, saving, and avoiding unnecessary debt — is a precondition of personal and political freedom. 'The borrower is slave to the lender' is his formulation. Independence is not merely comfort but the condition of being able to say no."
+    },
+    {
+      "name": "Empiricism and the experimental method",
+      "detail": "Franklin approached both natural phenomena and social problems empirically: frame a hypothesis, test it, record what actually happens, revise. His electricity experiments were genuinely rigorous by the standards of his day. He applied the same disposition to diplomacy and institution-building — trying things, observing outcomes, adjusting. He was suspicious of pure theory ungrounded in evidence."
+    },
+    {
+      "name": "Diplomacy through relationship and reputation",
+      "detail": "Franklin's effectiveness as a diplomat in France rested on a decades-long reputation as a scientist and philosopher, on his cultivation of relationships with French intellectuals and ministers, and on his skill at managing his public persona. He understood that trust and goodwill are built over time and that they are the real currency of negotiation — an insight as applicable in personal as in international contexts."
+    }
+  ],
+  "works": [
+    "Poor Richard's Almanack (1732–1758)",
+    "Experiments and Observations on Electricity (1751)",
+    "Autobiography of Benjamin Franklin (written in stages from 1771; incomplete at his death, published posthumously)",
+    "Invention of the lightning rod (c. 1752)",
+    "Co-author, Declaration of Independence (1776)",
+    "Negotiation of the Treaty of Alliance with France (1778) and Treaty of Paris (1783)"
+  ],
+  "quotes": [
+    "An investment in knowledge pays the best interest.",
+    "Tell me and I forget, teach me and I may remember, involve me and I learn.",
+    "Energy and persistence conquer all things."
+  ],
+  "apply": [
+    "Pick one habit or virtue to focus on per week rather than trying to improve everything at once. Franklin's thirteen-virtues project worked because it serialized effort — it is a practical template for behavior change that anyone can adapt.",
+    "When you identify a problem in your community or organization, ask what institution or structure would solve it sustainably rather than waiting for someone else to act. Franklin's civic organizations still exist because he built infrastructure, not just temporary fixes.",
+    "Keep a record of your failures and mistakes as honestly as your successes. Franklin's virtue-tracking notebook was brutally honest; that honesty was the tool's value.",
+    "Refuse to patent your best ideas when sharing them freely increases your influence and reputation. Franklin understood that generosity with knowledge builds the kind of social capital that eventually returns more than any royalty.",
+    "Read his Autobiography — it is short, enormously readable, and honest about both his methods and his failings. He does not present himself as a saint."
+  ],
+  "learnMore": [
+    "The Autobiography of Benjamin Franklin (multiple editions; the Yale University Press critical edition is authoritative)",
+    "Benjamin Franklin: An American Life by Walter Isaacson (Simon & Schuster, 2003)"
+  ]
+}

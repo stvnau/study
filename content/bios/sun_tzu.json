@@ -1,0 +1,51 @@
+{
+  "mentor": "sun_tzu",
+  "lifespan": "c. 544–496 BCE (traditional; disputed)",
+  "title": "Chinese military strategist",
+  "summary": "Sun Tzu is the name traditionally given to the author of The Art of War, one of the oldest and most influential treatises on military strategy ever written. Whether he was a single historical individual or a composite figure remains debated by scholars, but his work has shaped Chinese military thought for over two millennia. The Art of War's principles of adaptability, deception, and knowing both oneself and one's enemy have found lasting application far beyond warfare, in business, diplomacy, and leadership.",
+  "life": [
+    "The historical existence of Sun Tzu — sometimes rendered Sun Wu — is genuinely uncertain. Chinese tradition places him in the Spring and Autumn period (roughly 771–476 BCE) and identifies him with a general who served King Helü of Wu, a state in what is now eastern China. The Grand Historian Sima Qian, writing in the first century BCE, included a biography of Sun Wu in his Records of the Grand Historian, but historians have long questioned how much of this account is reliable biography and how much is later invention.",
+    "Sima Qian's account claims that Sun Wu presented King Helü with a thirteen-chapter manuscript on the art of war and was appointed as a general as a result. He is credited with victories that helped Wu expand its power against neighboring states, including Chu. However, no contemporaneous records independently corroborate these events, and some modern scholars argue that The Art of War was composed not by one figure in the sixth century BCE but was assembled or edited by multiple hands over a longer period, possibly reaching its current form during the Warring States period (475–221 BCE).",
+    "The discovery of bamboo-strip manuscripts at Yinqueshan in 1972, dated to the second century BCE, confirmed that an early version of The Art of War existed in written form by the Han dynasty at the latest, and the texts found there largely match the version that has been transmitted ever since. This archaeological evidence does not resolve questions about original authorship or dating but does establish the text's antiquity and stability.",
+    "Whatever its exact origins, The Art of War consists of thirteen chapters addressing topics such as planning, waging war, strategic attack, positioning, use of terrain, use of fire, and the employment of intelligence agents. Its aphoristic style — dense, compressed, and deliberately ambiguous — has made it endlessly reinterpretable. It was among the first Chinese texts translated into a European language (French, 1772, by Father J.J.M. Amiot) and its influence has spread globally through military academies, corporate boardrooms, and popular culture."
+  ],
+  "ideas": [
+    {
+      "name": "Know yourself and know your enemy",
+      "detail": "One of the text's most famous principles holds that if you know both yourself and your adversary, you need not fear the outcome of a hundred battles. Self-knowledge — understanding your own strengths, weaknesses, and resources honestly — is treated as the foundation of strategic competence, not an afterthought."
+    },
+    {
+      "name": "Win without fighting",
+      "detail": "The Art of War holds that the highest form of generalship is to defeat the enemy's plans rather than to engage them directly in battle. Achieving one's objectives through positioning, diplomacy, or disruption of the opponent's strategy is treated as superior to costly direct conflict."
+    },
+    {
+      "name": "Adaptability and shi (strategic advantage)",
+      "detail": "Sun Tzu emphasizes that effective strategy must respond to circumstances rather than follow fixed prescriptions. The concept of shi — the potential energy or momentum of a situation — must be recognized and exploited. Like water, which takes the shape of any vessel, the skilled commander shapes tactics to the terrain and the moment."
+    },
+    {
+      "name": "Deception as a strategic tool",
+      "detail": "All warfare is based on deception, the text asserts. Appearing weak when strong, strong when weak, near when far, far when near — managing the enemy's perceptions is a legitimate and central part of strategy. This is not mere trickery but a disciplined approach to information asymmetry."
+    },
+    {
+      "name": "Intelligence and preparation",
+      "detail": "The final chapter on espionage argues that a commander who fails to invest in intelligence is no commander at all. Knowing the enemy's dispositions, plans, and morale in advance — through human sources, not omens — is what allows effective action. Thorough preparation before engagement is what determines outcomes."
+    }
+  ],
+  "works": [
+    "The Art of War (Sunzi Bingfa) — thirteen chapters on military strategy, the foundational text traditionally attributed to Sun Tzu"
+  ],
+  "quotes": [
+    "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+    "If you know the enemy and know yourself, you need not fear the result of a hundred battles."
+  ],
+  "apply": [
+    "Before entering a negotiation or conflict, audit your own genuine strengths and weaknesses honestly — the text treats self-knowledge as a prerequisite, not a platitude.",
+    "Look for ways to achieve your goals that avoid costly direct confrontation: reframe the situation, shift the terrain, or change what is being contested rather than fighting on terms that favor the opponent.",
+    "Manage what information you broadcast. Sun Tzu's emphasis on deception means controlling your own visibility — in business this might mean not revealing strategy prematurely, in personal life it might mean not over-explaining your plans before they are ready.",
+    "Study the 'terrain' before acting — whether that is a market, an organization, or a relationship. Understanding the landscape in which you operate is a precondition of effective positioning.",
+    "Cultivate patience for the moment of decisive action rather than acting prematurely. The Art of War rewards waiting for the right confluence of conditions rather than forcing outcomes."
+  ],
+  "learnMore": [
+    "The Art of War by Sun Tzu (translated by Samuel B. Griffith, Oxford University Press, 1963 — includes authoritative commentary and historical context)"
+  ]
+}

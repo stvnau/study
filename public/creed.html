@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — The Daily Creed</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+<style>
+  .creed-hero { text-align:center; border-bottom: 3px double var(--ink); padding-bottom: 22px; margin-bottom: 6px; }
+  .creed-hero .headline { font-size: clamp(34px, 6vw, 60px); }
+
+  .toolbar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:center;
+    padding: 16px 0; border-bottom: 1px solid var(--ink); margin-bottom: 10px;
+    position: sticky; top: 0; background: var(--paper); z-index: 25; }
+  .toolbar .count { font-family:var(--sans); font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-dim); }
+
+  .verse { border-top: 1px solid var(--rule); padding: 26px 0; }
+  .verse:first-of-type { border-top: 1px solid var(--ink); }
+  .verse .vno { font-family: var(--serif-display); font-weight:800; font-size: 15px; color: var(--accent);
+    letter-spacing:.1em; text-transform:uppercase; }
+  .verse h3.realm { font-family: var(--serif-display); text-transform:none; letter-spacing:-.01em;
+    font-weight: 800; font-size: 28px; margin: 2px 0 14px; color: var(--ink); }
+  .verse .lines { font-family: var(--serif-body); font-size: 21px; line-height: 1.7; max-width: 70ch; }
+  .verse .lines p { margin: 0 0 .55em; }
+  .verse .lines .em { font-style: italic; color: var(--accent-ink); }
+  .verse .vow { font-family: var(--sans); font-size: 13px; letter-spacing:.04em; color: var(--ink-dim);
+    border-left: 3px solid var(--accent); padding: 8px 0 8px 14px; margin-top: 14px; }
+  .verse .vow b { text-transform:uppercase; font-size:11px; letter-spacing:.1em; color: var(--accent); }
+
+  /* Focus / rehearsal mode — one verse at a time, large */
+  body.focus .masthead, body.focus .topnav, body.focus .site-footer,
+  body.focus .creed-hero, body.focus #closing, body.focus #howto, body.focus #protocol { display:none; }
+  body.focus .verse { display:none; }
+  body.focus .verse.show { display:block; min-height: 70vh; padding-top: 4vh; }
+  body.focus .verse.show .lines { font-size: clamp(24px, 3.4vw, 34px); line-height: 1.6; max-width: 30ch; margin: 0 auto; }
+  body.focus .verse.show h3.realm { font-size: clamp(30px, 5vw, 46px); text-align:center; }
+  body.focus .verse.show .vno { display:block; text-align:center; }
+  body.focus .verse.show .vow { max-width: 40ch; margin: 18px auto 0; }
+  .focusnav { display:none; }
+  body.focus .focusnav { display:flex; position: fixed; bottom: 0; left:0; right:0;
+    justify-content:space-between; align-items:center; gap:10px; padding: 14px 22px;
+    padding-bottom: calc(14px + env(safe-area-inset-bottom));
+    background: var(--paper-2); border-top: 1px solid var(--ink); z-index: 40; }
+  body.focus .focusnav .prog { font-family:var(--sans); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-dim); }
+
+  .protocol { border:1px solid var(--ink); margin: 8px 0 24px; }
+  .protocol .hd { font-family:var(--serif-display); font-weight:800; font-size:20px; border-bottom:1px solid var(--ink); padding:11px 16px; }
+  .protocol .bd { padding: 14px 18px; }
+  .protocol ol { margin:0; padding-left:20px; }
+  .protocol li { font-size:16px; margin-bottom:9px; }
+
+  .closing { text-align:center; border-top: 3px double var(--ink); margin-top: 18px; padding-top: 26px; }
+  .closing .vow-final { font-family: var(--serif-display); font-style:italic; font-size: clamp(24px,4vw,36px); line-height:1.3; max-width: 26ch; margin: 0 auto 18px; }
+
+  @media (max-width: 760px) {
+    .toolbar { gap: 8px; padding: 12px 0; }
+    .toolbar .btn { flex: 1 1 44%; justify-content: center; min-height: 46px; }
+    .toolbar .count { flex-basis: 100%; text-align: center; order: 5; }
+    .verse .lines { font-size: 19px; }
+    .verse h3.realm { font-size: 24px; }
+    .protocol li { font-size: 15px; }
+    .focusnav { padding: 12px 14px; gap: 8px; flex-wrap: wrap; }
+    .focusnav .btn { flex: 1 1 30%; justify-content: center; }
+    .focusnav .prog { order: -1; flex-basis: 100%; text-align: center; }
+    body.focus .verse.show .lines { font-size: clamp(20px, 6vw, 26px); max-width: 24ch; }
+    body.focus .verse.show { padding-bottom: 120px; }
+  }
+</style>
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:14px;">
+
+  <div class="creed-hero">
+    <div class="kicker">The Daily Ritual</div>
+    <h2 class="headline">The Creed</h2>
+    <p class="dek narrow" style="margin-left:auto;margin-right:auto;">One script. Eight realms. Read it each morning, rehearse it aloud, and act on the vow it sets. You are not reciting words — you are casting the identity you intend to become, then going to prove it.</p>
+  </div>
+
+  <div class="toolbar">
+    <button class="btn primary" id="readBtn">▶ Read aloud</button>
+    <button class="btn" id="focusBtn">◇ Rehearsal mode</button>
+    <button class="btn ghost" id="markBtn">✓ Mark today complete</button>
+    <span class="count" id="streakCount">—</span>
+  </div>
+
+  <div class="protocol" id="protocol">
+    <div class="hd">How to use this — the 5-minute protocol</div>
+    <div class="bd">
+      <ol>
+        <li><b>Stand.</b> Feet planted, shoulders back, chin level. Posture primes state — your body leads, the mind follows.</li>
+        <li><b>Read it aloud.</b> Slowly, with conviction, as a declaration — not a wish. Hear your own voice make the claim.</li>
+        <li><b>See it.</b> On each realm, picture one concrete moment today where you will live that line.</li>
+        <li><b>Choose the vow.</b> Each verse ends in a small action. Pick the ones you will actually do today.</li>
+        <li><b>Go prove it.</b> The creed only works because you cash it in. Reading without reps is theatre.</li>
+      </ol>
+    </div>
+  </div>
+
+  <div id="verses"></div>
+
+  <div class="closing" id="closing">
+    <div class="kicker">The Seal</div>
+    <p class="vow-final" id="sealText"></p>
+    <div class="row" style="justify-content:center;">
+      <a class="btn primary" href="/area.html?area=confidence&mode=daily">Take today's first rep →</a>
+      <a class="btn ghost" href="/library.html">Study the principles</a>
+    </div>
+  </div>
+
+  <div id="howto" class="small muted center" style="margin-top:26px;max-width:60ch;margin-left:auto;margin-right:auto;">
+    This is a rehearsal and identity-priming ritual. Its power is real but ordinary: spoken intention, visualization, and a posture of self-belief make you more likely to act — and the action is what builds the skill. Repeat it daily; then go earn it.
+  </div>
+</main>
+
+<div class="focusnav">
+  <button class="btn ghost sm" id="fPrev">← Prev</button>
+  <span class="prog" id="fProg"></span>
+  <button class="btn ghost sm" id="fExit">Exit rehearsal</button>
+  <button class="btn primary sm" id="fNext">Next →</button>
+</div>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script>
+STVN.renderChrome({ active: "creed" });
+
+// ---- The script: one verse per realm ----
+const VERSES = [
+  { realm: "Foundation", lines: [
+      "I am STVN. I am the author of who I become.",
+      "Today I do not hope to improve — I <span class='em'>decide</span> to.",
+      "I am a person who shows up, does the rep, and keeps the promise I make to myself.",
+      "Skill is not given. It is forged, daily, by the one willing to begin again." ],
+    vow: "Name the one rep you will not skip today." },
+
+  { realm: "Sales — I move people to yes", lines: [
+      "I do not push; I uncover. I listen longer than is comfortable and I ask the question beneath the question.",
+      "I sell the outcome, not the feature, and I make it safe to say yes.",
+      "An objection is not a wall — it is information, and I welcome it.",
+      "I am calm under pressure, because I serve before I ask." ],
+    vow: "In one conversation today, ask one more question before you speak." },
+
+  { realm: "Confidence — I stand grounded", lines: [
+      "I act before I feel ready, and the confidence follows the action.",
+      "I control my judgements, my effort, and my response — and I release the rest.",
+      "Fear is a signal that I am at my edge, which is exactly where I grow.",
+      "I take up my space, steady my breath, and meet any room as an equal." ],
+    vow: "Do the one thing today that your nerves want you to avoid." },
+
+  { realm: "Debating — I win on truth", lines: [
+      "I build my case on claim, evidence, and reason — not volume.",
+      "I steelman my opponent until I understand them better than they understand themselves.",
+      "I separate the person from the argument, and I attack only the argument.",
+      "I would rather be corrected and right tomorrow than unchallenged and wrong today." ],
+    vow: "Argue the opposite side of one belief you hold, honestly." },
+
+  { realm: "Articulation — I say exactly what I mean", lines: [
+      "One idea per sentence. Concrete before abstract. The right word, not the big one.",
+      "I pause with intent; the silence is mine to command.",
+      "If I cannot explain it simply, I do not yet understand it — so I go deeper.",
+      "My words are clean, my structure clear, my meaning unmistakable." ],
+    vow: "Explain one complex thing to someone in plain words today." },
+
+  { realm: "History — I learn from those who lived it", lines: [
+      "I stand on the shoulders of those who already faced the storm.",
+      "I look for the pattern beneath the event, because history rhymes.",
+      "I borrow the courage of emperors and the patience of builders.",
+      "What others learned through ruin, I will learn through reading." ],
+    vow: "Take one lesson from a past life and apply it to a choice today." },
+
+  { realm: "Discipline of the body — I train the will", lines: [
+      "I treat my body as the instrument every other ambition plays through.",
+      "I do not negotiate with the part of me that wants to quit.",
+      "Comfort is not my master; I choose the harder right over the easy wrong.",
+      "Consistency, not intensity, is the engine of who I become." ],
+    vow: "Keep one promise to your body today — movement, food, or rest." },
+
+  { realm: "Leadership — I lead myself first", lines: [
+      "Before I lead anyone, I govern myself — my temper, my word, my attention.",
+      "I give clear direction, honest feedback, and trust earned by example.",
+      "I make the hard decision while it is still small.",
+      "I take the blame and share the credit." ],
+    vow: "Give one piece of clear, kind, specific feedback today." },
+
+  { realm: "Psychology — I master the machine", lines: [
+      "I watch my own mind: I name the bias before it drives me.",
+      "I reframe the story I tell about what happens to me.",
+      "I design my environment so the right action is the easy one.",
+      "I am not my impulse; I am the one who chooses what to do with it." ],
+    vow: "Catch one biased or anxious thought today and reframe it." },
+
+  { realm: "Wealth — I am someone money is drawn to", lines: [
+      "I live from abundance, not scarcity; there is enough, and I can create more.",
+      "I am paid in proportion to the <span class='em'>value</span> I create, so I make myself more valuable.",
+      "I know my worth and I name my price without apology.",
+      "I hold money as a tool for freedom and generosity — never as my master." ],
+    vow: "Ask for fair value once today, and give something generously with no expectation of return." }
+];
+
+const SEAL = "I read it. I rehearsed it. Now I go and become it.";
+
+// render verses
+const wrap = document.getElementById("verses");
+wrap.innerHTML = VERSES.map((v, i) => `
+  <section class="verse" data-i="${i}">
+    <div class="vno">${String(i).padStart(2,'0')} ${i===0 ? '' : '· Realm ' + i}</div>
+    <h3 class="realm">${v.realm}</h3>
+    <div class="lines">${v.lines.map(l => `<p>${l}</p>`).join("")}</div>
+    <div class="vow"><b>Today's vow</b><br>${STVN.escapeHtml(v.vow)}</div>
+  </section>`).join("");
+document.getElementById("sealText").textContent = "“" + SEAL + "”";
+
+// ---- streak tracking (localStorage) ----
+function loadCreed() { try { return JSON.parse(localStorage.getItem("stvn:creed") || "{}"); } catch(e){ return {}; } }
+function saveCreed(o) { localStorage.setItem("stvn:creed", JSON.stringify(o)); }
+function todayStr() { return new Date().toISOString().slice(0,10); }
+function streakOf(dates) {
+  const set = new Set(dates); let s=0; const d = new Date();
+  if (!set.has(d.toISOString().slice(0,10))) d.setDate(d.getDate()-1);
+  while (set.has(d.toISOString().slice(0,10))) { s++; d.setDate(d.getDate()-1); }
+  return s;
+}
+function refreshStreak() {
+  const c = loadCreed(); const days = c.days || [];
+  const s = streakOf(days);
+  const done = days.includes(todayStr());
+  const el = document.getElementById("streakCount");
+  el.textContent = (s ? `🔥 ${s}-day streak` : "No streak yet") + (done ? " · done today ✓" : "");
+  const mb = document.getElementById("markBtn");
+  mb.textContent = done ? "✓ Completed today" : "✓ Mark today complete";
+  mb.classList.toggle("primary", !done);
+}
+document.getElementById("markBtn").addEventListener("click", () => {
+  const c = loadCreed(); c.days = c.days || [];
+  const t = todayStr();
+  if (!c.days.includes(t)) c.days.push(t);
+  c.days = c.days.slice(-400);
+  saveCreed(c); refreshStreak();
+});
+refreshStreak();
+
+// ---- read aloud (Web Speech API) ----
+let speaking = false;
+const readBtn = document.getElementById("readBtn");
+function speakAll() {
+  if (!("speechSynthesis" in window)) { alert("Read-aloud isn't supported in this browser. Read it yourself — out loud."); return; }
+  if (speaking) { speechSynthesis.cancel(); speaking=false; readBtn.textContent="▶ Read aloud"; return; }
+  const text = VERSES.map(v => v.realm + ". " + v.lines.map(l => l.replace(/<[^>]+>/g,"")).join(" ")).join(". ... ") + " ... " + SEAL;
+  const u = new SpeechSynthesisUtterance(text);
+  u.rate = 0.92; u.pitch = 1.0;
+  u.onend = () => { speaking=false; readBtn.textContent="▶ Read aloud"; };
+  speaking = true; readBtn.textContent = "■ Stop";
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+readBtn.addEventListener("click", speakAll);
+
+// ---- rehearsal (focus) mode ----
+let fi = 0;
+const verseEls = () => Array.from(document.querySelectorAll(".verse"));
+function showVerse(i) {
+  const els = verseEls();
+  fi = Math.max(0, Math.min(els.length-1, i));
+  els.forEach((e,idx) => e.classList.toggle("show", idx===fi));
+  document.getElementById("fProg").textContent = `${fi+1} / ${els.length}`;
+  window.scrollTo(0,0);
+}
+function enterFocus() { document.body.classList.add("focus"); showVerse(0); }
+function exitFocus() { document.body.classList.remove("focus"); if (speaking){ speechSynthesis.cancel(); speaking=false; readBtn.textContent="▶ Read aloud"; } }
+document.getElementById("focusBtn").addEventListener("click", enterFocus);
+document.getElementById("fExit").addEventListener("click", exitFocus);
+document.getElementById("fNext").addEventListener("click", () => {
+  if (fi >= verseEls().length-1) { exitFocus(); document.getElementById("markBtn").click(); }
+  else showVerse(fi+1);
+});
+document.getElementById("fPrev").addEventListener("click", () => showVerse(fi-1));
+document.addEventListener("keydown", (e) => {
+  if (!document.body.classList.contains("focus")) return;
+  if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); document.getElementById("fNext").click(); }
+  if (e.key === "ArrowLeft") showVerse(fi-1);
+  if (e.key === "Escape") exitFocus();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STVN — The Mentors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/wsj.css" />
+</head>
+<body>
+<div id="chrome-top"></div>
+
+<main class="wrap" style="margin-top:14px;">
+  <div class="kicker">The Faculty</div>
+  <h2 class="headline">The Mentors</h2>
+  <p class="dek narrow" style="margin-left:0;">Fourteen of history's greatest minds — Stoics, orators, strategists, and polymaths — plus a modern coach. Each teaches in their own voice across the disciplines they mastered. Pick one and begin.</p>
+
+  <div id="groups"></div>
+</main>
+
+<div id="chrome-bottom"></div>
+
+<script src="/js/common.js"></script>
+<script>
+STVN.renderChrome({ active: "mentors" });
+const AREA_NAMES = Object.fromEntries(window.STVN_AREAS.map(a => [a.id, a.name]));
+const GROUP_ORDER = ["Stoics", "Orators & statesmen", "Strategists", "Thinkers & polymaths"];
+
+(async function () {
+  let mentors = [];
+  try { mentors = (await (await fetch("/api/mentors")).json()).mentors; }
+  catch (e) { document.getElementById("groups").innerHTML = '<p class="muted">Could not load mentors.</p>'; return; }
+
+  const byGroup = {};
+  mentors.forEach(m => { (byGroup[m.group] = byGroup[m.group] || []).push(m); });
+
+  const html = GROUP_ORDER.filter(g => byGroup[g]).map(g => `
+    <div class="section-label"><span class="diamond">◆</span> ${g} <span class="diamond">◆</span></div>
+    <div class="mentor-grid">
+      ${byGroup[g].map(m => `
+        <div class="mentor">
+          <p class="name">${STVN.escapeHtml(m.name)}</p>
+          <p class="era">${STVN.escapeHtml(m.era)}</p>
+          <p class="blurb">${STVN.escapeHtml(m.blurb)}</p>
+          <p class="small" style="margin:10px 0 12px;color:var(--ink-mute)">
+            Teaches: ${m.domains.map(d => STVN.escapeHtml(AREA_NAMES[d] || d)).join(" · ")}
+          </p>
+          <a class="btn sm" href="/area.html?area=${m.domains[0]}&mentor=${m.id}">Study with ${STVN.escapeHtml(m.name.split(" ")[0])} →</a>
+        </div>`).join("")}
+    </div>`).join("");
+  document.getElementById("groups").innerHTML = html;
+})();
+</script>
+</body>
+</html>

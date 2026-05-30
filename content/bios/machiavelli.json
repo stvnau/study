@@ -1,0 +1,56 @@
+{
+  "mentor": "machiavelli",
+  "lifespan": "1469–1527",
+  "title": "Florentine statesman and political theorist",
+  "summary": "Niccolò Machiavelli was a Florentine diplomat, historian, and political writer whose experience at the heart of Renaissance Italian politics led him to produce some of the most clear-eyed — and controversial — analyses of power ever written. The Prince, his short treatise on how a ruler acquires and maintains political power, shattered centuries of moralistic political theory by insisting on examining how power actually works rather than how it should work in an ideal world. His Discourses on Livy remains an equally serious work of republican political thought.",
+  "life": [
+    "Niccolò Machiavelli was born in Florence on 3 May 1469, the son of a lawyer of modest means. He received a humanist education and gained direct exposure to Florentine politics and history from an early age. His father kept a diary that gives historians a rare window into the household, and the family owned a small farm outside the city that would later become Machiavelli's place of exile and writing.",
+    "In 1498, at the age of twenty-nine, Machiavelli was appointed Second Chancellor of the Florentine Republic — a significant administrative post — and subsequently head of the Ten of War, a committee overseeing military affairs and diplomacy. Over the next fourteen years he served the republic as a diplomat on important missions, meeting figures including Cesare Borgia (1502), Pope Julius II (1506), and Holy Roman Emperor Maximilian I (1507–1508). These encounters with powerful and ruthless operators formed the empirical basis for much of his later writing.",
+    "The Medici family returned to power in Florence in 1512 with Spanish military backing, dissolved the republic, and dismissed Machiavelli from his posts. In 1513 he was briefly imprisoned and tortured on suspicion of involvement in an anti-Medici conspiracy, though no guilt was proved and he was released. He retired to his small farm at Sant'Andrea in Percussina, south of Florence, where he turned to writing. In a famous letter to his friend Francesco Vettori in December 1513, he described spending his evenings in the company of ancient authors, conversing with them — the setting in which he composed The Prince.",
+    "Machiavelli spent the rest of his life seeking to regain political favor and employment. He dedicated The Prince to Lorenzo de' Medici the Younger, hoping it might secure him a position, but no appointment came. He found more success as a playwright — his comedy Mandragola (c. 1518) is one of the finest Italian comedies of the Renaissance and is still performed today. He was eventually commissioned to write a history of Florence (Florentine Histories, completed 1525) by the Medici-backed Florentine Studio. He died on 21 June 1527, just weeks after a republican government was briefly restored in Florence — he had applied for a position but was rejected as too associated with the Medici. He was buried in Santa Croce, Florence."
+  ],
+  "ideas": [
+    {
+      "name": "Virtù and Fortuna",
+      "detail": "Machiavelli frames political success as the product of virtù — not virtue in the moral sense, but the active qualities of energy, skill, decisiveness, and adaptability — in tension with fortuna, the unpredictable forces of fortune and circumstance. He likens fortune to a river that can be channeled but not stopped, arguing that bold virtù can control roughly half of what happens to us."
+    },
+    {
+      "name": "Political realism: how things are, not how they should be",
+      "detail": "The central methodological break in The Prince is Machiavelli's insistence on departing from imagined republics and principalities and looking at the 'effective truth' of political life. A ruler who tries to act as people should behave, rather than as they do behave, will come to ruin. This empirical approach to politics — studying cases and drawing generalizations — is the foundation of modern political science."
+    },
+    {
+      "name": "The uses of cruelty and the appearance of virtue",
+      "detail": "Machiavelli argues that a ruler must be willing to use cruelty when necessary but should use it 'well' — decisively and all at once, rather than gradually and repeatedly. He also argues that a ruler must appear to have virtues such as mercy, faith, and piety, even when political necessity requires their abandonment, because perceptions of character matter enormously in maintaining power."
+    },
+    {
+      "name": "The importance of one's own arms",
+      "detail": "A recurring theme in both The Prince and the Discourses is that rulers and states must rely on their own citizens and soldiers, not on mercenaries or auxiliaries. Mercenaries fight without genuine commitment; depending on them produces fragile power. Self-reliance — building genuine capability rather than outsourcing it — is a prerequisite for durable strength."
+    },
+    {
+      "name": "Republican liberty and institutional checks (Discourses)",
+      "detail": "The Discourses on Livy, Machiavelli's longer and arguably deeper work, argues that well-ordered republics — with conflict institutionalized between classes, rotating offices, and laws that constrain ambition — produce greater power and longevity than principalities. He admires the Roman republic precisely because its internal tensions were channeled into laws and institutions rather than suppressed."
+    }
+  ],
+  "works": [
+    "The Prince (Il Principe, written 1513, published posthumously 1532)",
+    "Discourses on Livy (Discorsi sopra la prima deca di Tito Livio, written c. 1513–1519, published 1531)",
+    "The Art of War (Dell'arte della guerra, 1521)",
+    "Florentine Histories (Istorie Fiorentine, 1525)",
+    "Mandragola (comedy, c. 1518)"
+  ],
+  "quotes": [
+    "It is better to be feared than loved, if you cannot be both.",
+    "Never waste the opportunity offered by a good crisis."
+  ],
+  "apply": [
+    "When facing a difficult decision, ask what the 'effective truth' of the situation is — set aside how you wish things were and assess how they actually are. Machiavelli's realism is a cure for wishful thinking.",
+    "Distinguish between adaptable boldness (virtù) and mere recklessness. Identify what aspects of your situation you can shape through skill and energy, and what genuinely lies outside your control.",
+    "Build real capability rather than dependence on others. In career terms, this means developing skills and relationships you own rather than relying entirely on a single employer, platform, or ally.",
+    "When difficult action is necessary, do it decisively and completely rather than drawing it out. Machiavelli's argument that cruelties done all at once are better than cruelties administered gradually applies broadly to hard conversations, restructurings, and endings.",
+    "Read the Discourses alongside The Prince. The fuller Machiavelli is a republican who believed in institutions, laws, and civic participation — not just a cynical handbook for tyrants."
+  ],
+  "learnMore": [
+    "The Prince by Niccolò Machiavelli (translated by Harvey C. Mansfield, University of Chicago Press)",
+    "Discourses on Livy by Niccolò Machiavelli (translated by Harvey C. Mansfield and Nathan Tarcov, University of Chicago Press)"
+  ]
+}

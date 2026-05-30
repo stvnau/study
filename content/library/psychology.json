@@ -1,0 +1,86 @@
+{
+  "area": "psychology",
+  "intro": "This section is educational content about how the mind works — it is not therapy, clinical guidance, or a substitute for professional mental health support. Mastery of psychology, in the practical sense intended here, means developing an accurate working model of your own cognitive machinery: how you actually form beliefs, make decisions, regulate emotion, and build or break habits. The gap between the self we imagine ourselves to be and the self that is actually operating is where most of the interesting and actionable work lives. The figures featured here — Stoic philosophers, Renaissance observers, and empirical thinkers — all converged on a similar project: rigorous self-examination as the precondition for self-directed life.",
+  "principles": [
+    {
+      "title": "System 1 Runs the Defaults",
+      "summary": "Most of your judgments and decisions are produced by fast, automatic cognitive processes before your reflective mind has a chance to review them.",
+      "detail": "The dual-process framework, developed by psychologists including Daniel Kahneman, describes two modes of thinking: fast, associative, and largely unconscious (System 1), and slow, deliberate, and effortful (System 2). System 1 is not inferior — it is efficient and often accurate, particularly in familiar domains. But it is also the source of cognitive biases, emotional reactions, and snap judgments that your System 2 self would, on reflection, revise. The practical implication is that important decisions made in haste are usually System 1 decisions dressed up in System 2 language — the reasoning is post-hoc rationalization.",
+      "practice": "For one significant decision this week, deliberately introduce a delay between your initial reaction and your final choice. Write down your first instinct, then spend ten minutes asking what assumptions it is based on."
+    },
+    {
+      "title": "Name the Bias, Then Check for It",
+      "summary": "You cannot eliminate cognitive biases, but you can develop enough familiarity with their signatures to catch them operating in real time.",
+      "detail": "Confirmation bias (seeking information that confirms existing beliefs), availability bias (overweighting recent or emotionally vivid examples), and sunk cost reasoning (continuing an investment because of what you have already spent rather than what the future return will be) are three of the most consequential and well-documented cognitive biases. Knowing their names is not enough — you need to have experienced them in your own thinking well enough that you recognize the feeling. The practice is not vigilance against all biases simultaneously (impossible) but building a personal library of the two or three you are most prone to.",
+      "practice": "Identify the one cognitive bias you have caught operating most reliably in your own thinking. Write one paragraph describing a recent specific instance of it. Keep that paragraph somewhere you will reread it."
+    },
+    {
+      "title": "The Emotion Comes Before the Story",
+      "summary": "Emotional responses typically precede the narrative you construct to explain them, not the other way around.",
+      "detail": "Research on emotion and cognition consistently shows that the physiological and neural components of emotional response precede conscious awareness of them by fractions of a second. The story you tell yourself about why you feel the way you do is usually a post-hoc construction, and it is often inaccurate. This matters practically because it means that the narrative — 'I am angry because he disrespected me' — should be treated as a hypothesis rather than a fact. Distinguishing the raw emotion from the meaning you have assigned to it is the basic work of emotional self-regulation.",
+      "practice": "The next time you notice a strong emotional reaction, pause before acting or speaking and write down (or think through) the distinction between the raw sensation and the story you are attaching to it. Ask whether the story is the only available interpretation."
+    },
+    {
+      "title": "Habits Are Cues, Routines, and Rewards",
+      "summary": "Habits are not acts of will — they are behavioral loops triggered by context cues and maintained by neurological reward, and they are most reliably changed by modifying the cue or the reward rather than the behavior.",
+      "detail": "The habit loop framework, supported by decades of behavioral and neuroscientific research, describes habits as three-part structures: a contextual cue that triggers the behavior, the routine behavior itself, and the reward that consolidates the neural pathway. Willpower-based approaches to habit change work against the structure rather than with it. The most effective interventions either change the cue (alter the environment so the trigger is not encountered), change the routine while preserving the reward (substitute a different behavior that delivers the same neurochemical outcome), or change the reward (make a new reward more immediately available than the old one).",
+      "practice": "Identify one habit you want to change. Map its three components: the specific cue, the behavior, and the reward you get from it. Design one intervention that targets the cue or the reward rather than asking for willpower against the behavior itself."
+    },
+    {
+      "title": "Autonomy, Mastery, and Purpose Drive Intrinsic Motivation",
+      "summary": "People are most sustainably motivated when they feel they are choosing their work, improving at it, and doing something that matters — not primarily when they are rewarded or threatened.",
+      "detail": "Self-determination theory, developed by Deci and Ryan, identifies three basic psychological needs whose satisfaction produces intrinsic motivation: autonomy (the sense that your actions reflect your own choices), competence (the sense that you are developing skill and mastery), and relatedness (the sense that you are connected to others in meaningful ways). Extrinsic rewards — money, praise, threat of consequences — can produce compliance but tend to undermine intrinsic motivation over time when they become the primary reason for an activity. This has practical implications for how you structure your own work and how you design incentive systems for others.",
+      "practice": "Assess one activity you are trying to sustain — a practice, a project, a relationship investment. Score it on autonomy, mastery, and purpose from 1 to 5. Address the lowest-scoring dimension first."
+    },
+    {
+      "title": "Your Explanatory Style Shapes What You Attempt",
+      "summary": "Whether you explain negative events as permanent, pervasive, and personal or as temporary, specific, and situational has a measurable effect on your resilience and motivation.",
+      "detail": "Martin Seligman's research on explanatory style — the habitual way people explain why bad things happen — found that people who attribute setbacks to permanent ('this always happens to me'), pervasive ('everything is affected'), and personal causes ('it's my fault') show significantly higher rates of learned helplessness and depression. Those who attribute setbacks to temporary, specific, and sometimes situational causes show greater persistence and adaptability. Explanatory style is not fixed — it is a cognitive habit that can be identified and deliberately revised through what Seligman called learned optimism.",
+      "practice": "Think of a recent setback or frustration. Write down how you explained it to yourself. Identify whether your explanation used permanent, pervasive, or personal language — and write an alternative explanation that is accurate but more specific and temporary in its framing."
+    },
+    {
+      "title": "Attention Is the Fundamental Resource",
+      "summary": "What you pay attention to, sustained over time, shapes your cognitive architecture, your emotional landscape, and your character.",
+      "detail": "William James, one of the founding figures of psychology, argued that the ability to voluntarily bring back wandering attention is the root of both will and judgment. Modern research on attention confirms that sustained attention is trainable, that divided attention is largely illusory (what feels like multitasking is almost always rapid context-switching with measurable costs to quality), and that what you habitually attend to shapes what you notice, what you care about, and what problems you are capable of solving. Managing attention is therefore not a productivity technique — it is the practice of shaping the person you are becoming.",
+      "practice": "For one hour this week, work on a single thing without switching tabs, checking messages, or attending to anything else. At the end, note what the quality of the work was and what the experience of focused attention felt like."
+    }
+  ],
+  "teachings": [
+    {
+      "mentor": "socrates",
+      "title": "The Unexamined Life",
+      "lesson": "Socrates' conviction that an unexamined life is not worth living is not a philosophical boast — it is a practical hypothesis about what goes wrong when people do not examine their assumptions. His method, preserved in Plato's dialogues, was to take a confident belief and apply questions until its foundations either held firm or gave way. What he found, repeatedly, was that people who felt most certain about important things — courage, justice, virtue, knowledge — could not survive basic questioning about what those things actually were. The discovery was not that they were stupid but that confidence without examination is almost universally unearned.",
+      "application": "Take one belief you hold with strong confidence — about yourself, your work, or another person — and apply three honest questions to it: What is the evidence? What would change my mind? Could I be wrong about this?"
+    },
+    {
+      "mentor": "marcus_aurelius",
+      "title": "You Suffer From Your Judgments, Not From Events",
+      "lesson": "Marcus Aurelius returned persistently in the Meditations to the Stoic principle that external events do not have an inherent emotional meaning — that meaning is assigned by the mind that interprets them. 'It is not things that disturb us but our judgments about things.' This is not a counsel of indifference; it is a precise observation about where psychological suffering actually originates. The person who has lost a job suffers not from the job loss itself but from the cascade of judgments about what that loss means, who it makes them, and what it implies about the future. Each of those judgments is a claim that can be examined.",
+      "application": "When experiencing distress, identify the specific judgment — the interpretation — that is producing it, and ask whether that judgment is necessarily true or is one available interpretation among several."
+    },
+    {
+      "mentor": "epictetus",
+      "title": "The Dichotomy of Control",
+      "lesson": "Epictetus opened his Enchiridion with the most practically applicable sentence in ancient philosophy: some things are in our power, and some things are not. In our power are our opinions, impulses, desires, and aversions. Not in our power are our bodies, reputation, property, and all external circumstances. He was not saying that external things do not matter — he was saying that they are not the right target for our most determined effort. Most human anxiety is generated by intense effort applied to the wrong category of problem: trying to control outcomes that depend on things outside our power while neglecting the internal work that is fully available to us.",
+      "application": "When anxious or stuck, write two columns: what is actually in my control in this situation, and what is not. Redirect your energy entirely to the first column."
+    },
+    {
+      "mentor": "franklin",
+      "title": "Track the Virtue, Not the Intention",
+      "lesson": "Franklin's system of self-improvement was empirical rather than aspirational: he tracked his actual daily behavior against his stated values, not his intentions. He found, when he began the practice, that he failed at his target virtues far more than he expected — and that this information was useful in a way that a vague aspiration to 'be better' could never be. His insight is a specific application of a general psychological principle: self-knowledge derived from behavioral observation is more accurate and more actionable than self-knowledge derived from introspection alone. We are systematically poor at predicting our own behavior from the inside.",
+      "application": "Choose one value or behavior standard you hold. Track your actual behavior against it for one week — not to judge yourself but to get accurate data on the gap between who you intend to be and who you currently are."
+    },
+    {
+      "mentor": "da_vinci",
+      "title": "Saper Vedere: Learning to See What Is Actually There",
+      "lesson": "Leonardo da Vinci's notebooks document an almost pathological commitment to observing things as they actually are rather than as received wisdom, convention, or his own prior assumptions said they should be. He coined the phrase saper vedere — knowing how to see — to describe the skill that was the foundation of everything else he did, across anatomy, engineering, painting, and natural philosophy. His self-directed education was a continuous practice of suspending the category label in favor of the direct observation: not 'a hand' but the actual tendons, proportions, and movements of this specific hand. The psychological application is the same: most error comes from seeing categories and labels where direct observation would reveal something different.",
+      "application": "In a familiar situation this week — a conversation, a piece of work, a relationship — try to observe it as if for the first time, suspending the category and asking what is actually present rather than what you expect to be there."
+    },
+    {
+      "mentor": "seneca",
+      "title": "The Impermanence Practice",
+      "lesson": "Seneca wrote extensively about the relationship between the mind's awareness of impermanence and its capacity for genuine enjoyment and focused effort. His insight was that people who deny or avoid thinking about impermanence — of health, relationships, opportunity, life itself — tend to sleepwalk through what they have, taking it for granted until it is gone. The periodic deliberate contemplation of loss is not morbid; it is a technique for restoring the actual value of what is present. Psychologists working in the tradition of terror management theory and attention restoration have found empirical support for essentially the same mechanism.",
+      "application": "Choose one person, capacity, or opportunity in your life that you tend to take for granted. Spend three minutes imagining it removed. Notice whether its value changes in your perception — and act from that perception today."
+    }
+  ]
+}
